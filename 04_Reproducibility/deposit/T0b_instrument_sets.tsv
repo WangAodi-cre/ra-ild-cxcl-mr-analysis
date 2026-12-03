@@ -1,0 +1,175 @@
+threshold	rsid	derivation
+r2<0.001	rs233724	indep-pairwise 2000 1 0.001
+r2<0.001	rs2149083	indep-pairwise 2000 1 0.001
+r2<0.001	rs4456287	indep-pairwise 2000 1 0.001
+r2<0.001	rs4731532	indep-pairwise 2000 1 0.001
+r2<0.001	rs4839349	indep-pairwise 2000 1 0.001
+r2<0.001	rs7731626	indep-pairwise 2000 1 0.001
+r2<0.001	rs7986796	indep-pairwise 2000 1 0.001
+r2<0.001	rs8126001	indep-pairwise 2000 1 0.001
+r2<0.001	rs10818940	indep-pairwise 2000 1 0.001
+r2<0.001	rs10821949	indep-pairwise 2000 1 0.001
+r2<0.001	rs11571297	indep-pairwise 2000 1 0.001
+r2<0.001	rs11933540	indep-pairwise 2000 1 0.001
+r2<0.001	rs13281279	indep-pairwise 2000 1 0.001
+r2<0.001	rs55842014	indep-pairwise 2000 1 0.001
+r2<0.001	rs74908652	indep-pairwise 2000 1 0.001
+r2<0.001	rs78782944	indep-pairwise 2000 1 0.001
+r2<0.001	rs143365361	indep-pairwise 2000 1 0.001
+r2<0.001	rs201121732	indep-pairwise 2000 1 0.001
+r2<0.01	rs548877	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs793102	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs952579	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs2258734	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs2394322	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs3087243	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs3118470	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs3757387	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs6448432	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs6456160	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs6679677	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs7137828	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs7553012	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs7731626	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs8126001	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs9594366	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs10174238	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs10818940	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs10821948	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs10858044	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs12031069	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs12040903	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs13180950	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs16903065	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs34536443	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs72660908	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs72685660	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs72699046	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs72836346	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs74908652	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs75725733	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs78248443	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs111960587	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs114243257	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs143365361	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.01	rs201121732	clump --clump-r2 0.01 --clump-kb 10000
+r2<0.1	rs548877	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs793102	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs952579	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs1235629	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs1806763	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs2258734	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs2394322	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs3087243	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs3118470	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs3757387	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs4839349	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs6448432	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs6456160	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs6669008	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs6679677	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs7137828	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs7522138	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs7552539	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs7553012	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs7731626	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs7779637	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs8126001	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs9594366	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs10174238	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs10818940	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs10821948	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs10850034	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs10858044	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs12040903	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs12130666	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs12729772	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs12729894	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs13180950	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs16903065	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs34256036	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs34420397	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs34536443	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs55686954	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs72660908	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs72687965	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs72767222	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs72836346	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs74714424	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs74908652	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs75725733	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs76824778	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs78248443	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs78782944	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs111960587	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs114243257	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs143365361	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs189306022	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.1	rs201121732	clump --clump-r2 0.1 --clump-kb 10000
+r2<0.2	rs233724	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs548877	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs573741	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs793102	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs952579	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs1217195	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs1217390	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs1235629	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs2258734	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs2394322	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs2636008	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs3087243	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs3118470	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs3757387	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs4274063	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs4839349	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs6448432	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs6456160	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs6679677	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs7137828	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs7552539	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs7553012	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs7731626	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs7779637	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs8126001	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs9594366	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs10174238	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs10818940	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs10821948	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs10850034	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs10858044	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs12040903	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs12046289	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs12729772	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs12729894	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs13180950	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs13246321	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs13281279	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs13328207	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs16903065	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs34536443	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs55657883	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs55686954	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs55820036	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs56016486	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs61820062	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs72660908	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs72683419	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs72685661	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs72685677	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs72767222	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs72836346	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs74714424	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs74908652	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs75725733	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs76824778	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs78248443	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs78782944	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs79706298	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs111960587	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs114243257	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs114840167	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs138746404	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs143365361	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs151065194	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs189306022	clump --clump-r2 0.2 --clump-kb 10000
+r2<0.2	rs201121732	clump --clump-r2 0.2 --clump-kb 10000

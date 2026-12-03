@@ -1,0 +1,6 @@
+endpoint,cases,OR,ci_low,ci_high,p
+ILD composite,6356,1.4052,1.328,1.487,2.7e-32
+Idiopathic pulmonary fibrosis,2992,1.3831,1.274,1.501,1e-14
+ILD with respiratory insufficiency,1162,1.2456,1.092,1.421,0.0011
+Hypersensitivity pneumonitis,584,0.8927,0.742,1.074,0.229
+Pneumonia,84364,1.0577,1.04,1.076,2.2e-10

@@ -1,0 +1,4 @@
+gene,log2_difference,exact_permutation_p,BH_q_three_gene_family
+CXCL9,0.039,0.865,0.865
+CXCL10,0.138,0.746,0.865
+CXCL11,0.113,0.183,0.548

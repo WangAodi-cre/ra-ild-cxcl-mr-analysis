@@ -1,0 +1,3064 @@
+{
+ "alpha": 0.00013089005235602096,
+ "z_80": 4.666399091075852,
+ "n_cells": 382,
+ "cells_with_abs_indirect_exceeding_own_mde": 0,
+ "cells": [
+  {
+   "acc": "GCST90274758",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0047180963376,
+   "mde": 0.03637436918187714,
+   "mde_pct": 10.692694316203015
+  },
+  {
+   "acc": "GCST90274758",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0047180963376,
+   "mde": 0.03637436918187714,
+   "mde_pct": 10.692694316203015
+  },
+  {
+   "acc": "GCST90274758",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.006739446591,
+   "mde": 0.05148012014931818,
+   "mde_pct": 22.801002563438985
+  },
+  {
+   "acc": "GCST90274758",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.006739446591,
+   "mde": 0.05148012014931818,
+   "mde_pct": 22.801002563438985
+  },
+  {
+   "acc": "GCST90274758",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.005526354999600001,
+   "mde": 0.05145215830521294,
+   "mde_pct": 19.08682194751971
+  },
+  {
+   "acc": "GCST90274758",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.005526354999600001,
+   "mde": 0.05145215830521294,
+   "mde_pct": 19.08682194751971
+  },
+  {
+   "acc": "GCST90274759",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0013935211185,
+   "mde": 0.009706046759358591,
+   "mde_pct": 2.8532121202613916
+  },
+  {
+   "acc": "GCST90274759",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0019449498579,
+   "mde": 0.012490063775255052,
+   "mde_pct": 3.671608248954126
+  },
+  {
+   "acc": "GCST90274759",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0004828970145,
+   "mde": 0.010102643781062256,
+   "mde_pct": 4.474550682503842
+  },
+  {
+   "acc": "GCST90274759",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0008579030118,
+   "mde": 0.011971894803933084,
+   "mde_pct": 5.302458566956462
+  },
+  {
+   "acc": "GCST90274759",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00503861586,
+   "mde": 0.02969600005030422,
+   "mde_pct": 11.016102806639049
+  },
+  {
+   "acc": "GCST90274759",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0059977539045,
+   "mde": 0.03495987718693626,
+   "mde_pct": 12.968803897709435
+  },
+  {
+   "acc": "GCST90274761",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00100722150312,
+   "mde": 0.06253823515397865,
+   "mde_pct": 18.383885318607355
+  },
+  {
+   "acc": "GCST90274761",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00100722150312,
+   "mde": 0.06253823515397865,
+   "mde_pct": 18.383885318607355
+  },
+  {
+   "acc": "GCST90274761",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.000602014673,
+   "mde": 0.03779444498449315,
+   "mde_pct": 14.020322291344245
+  },
+  {
+   "acc": "GCST90274761",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.000602014673,
+   "mde": 0.03779444498449315,
+   "mde_pct": 14.020322291344245
+  },
+  {
+   "acc": "GCST90274762",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00033924909753,
+   "mde": 0.019738413760622325,
+   "mde_pct": 5.8023500991523695
+  },
+  {
+   "acc": "GCST90274762",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.000125720845362,
+   "mde": 0.008122572548639462,
+   "mde_pct": 2.3877303518175186
+  },
+  {
+   "acc": "GCST90274762",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00063221386032,
+   "mde": 0.036688923508054874,
+   "mde_pct": 16.249850166055907
+  },
+  {
+   "acc": "GCST90274762",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00027422787583800004,
+   "mde": 0.016645385886012873,
+   "mde_pct": 7.372389286496978
+  },
+  {
+   "acc": "GCST90274762",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00078076007541,
+   "mde": 0.0453497352297221,
+   "mde_pct": 16.823051747649814
+  },
+  {
+   "acc": "GCST90274762",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.00121260108753,
+   "mde": 0.07050078490172723,
+   "mde_pct": 26.153148340199333
+  },
+  {
+   "acc": "GCST90274763",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0009783316358,
+   "mde": 0.04002259677994147,
+   "mde_pct": 11.7651358012219
+  },
+  {
+   "acc": "GCST90274763",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0009783316358,
+   "mde": 0.04002259677994147,
+   "mde_pct": 11.7651358012219
+  },
+  {
+   "acc": "GCST90274763",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00168314693027,
+   "mde": 0.05589286728010123,
+   "mde_pct": 24.75544747050133
+  },
+  {
+   "acc": "GCST90274763",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00168314693027,
+   "mde": 0.05589286728010123,
+   "mde_pct": 24.75544747050133
+  },
+  {
+   "acc": "GCST90274763",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.013979443629800001,
+   "mde": 0.10609627720863181,
+   "mde_pct": 39.35774162015432
+  },
+  {
+   "acc": "GCST90274763",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.013979443629800001,
+   "mde": 0.10609627720863181,
+   "mde_pct": 39.35774162015432
+  },
+  {
+   "acc": "GCST90274764",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0097863077586,
+   "mde": 0.0491019839574766,
+   "mde_pct": 14.434133610707109
+  },
+  {
+   "acc": "GCST90274764",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.026468617745999998,
+   "mde": 0.07472584957625726,
+   "mde_pct": 21.966584851060038
+  },
+  {
+   "acc": "GCST90274764",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0102642522186,
+   "mde": 0.07416099149751344,
+   "mde_pct": 32.846561980379846
+  },
+  {
+   "acc": "GCST90274764",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0060156338886,
+   "mde": 0.11319611469483405,
+   "mde_pct": 50.135564832445866
+  },
+  {
+   "acc": "GCST90274764",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.018806913683999997,
+   "mde": 0.0987549906451591,
+   "mde_pct": 36.63439950743822
+  },
+  {
+   "acc": "GCST90274764",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0360533454,
+   "mde": 0.14685321704623708,
+   "mde_pct": 54.47703844715116
+  },
+  {
+   "acc": "GCST90274765",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0030851256744,
+   "mde": 0.06123458507229508,
+   "mde_pct": 18.000661303118985
+  },
+  {
+   "acc": "GCST90274765",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0005981447001600001,
+   "mde": 0.08309805331644164,
+   "mde_pct": 24.42769736957941
+  },
+  {
+   "acc": "GCST90274765",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00119003874318,
+   "mde": 0.062379591082809466,
+   "mde_pct": 27.628475070764807
+  },
+  {
+   "acc": "GCST90274765",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.012750410736,
+   "mde": 0.10182576036119782,
+   "mde_pct": 45.09953388386847
+  },
+  {
+   "acc": "GCST90274765",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0092234691864,
+   "mde": 0.0889090471450968,
+   "mde_pct": 32.981923563159164
+  },
+  {
+   "acc": "GCST90274765",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0017386957098,
+   "mde": 0.14309706307446146,
+   "mde_pct": 53.083646130322215
+  },
+  {
+   "acc": "GCST90274766",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.005004778771,
+   "mde": 0.03844408141712895,
+   "mde_pct": 11.301111747262661
+  },
+  {
+   "acc": "GCST90274766",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.006143672300999999,
+   "mde": 0.05191670776768831,
+   "mde_pct": 15.261556380202924
+  },
+  {
+   "acc": "GCST90274766",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0088398669315,
+   "mde": 0.058059436631887215,
+   "mde_pct": 25.715040284206033
+  },
+  {
+   "acc": "GCST90274766",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0111063295045,
+   "mde": 0.07992417692145298,
+   "mde_pct": 35.399128004772855
+  },
+  {
+   "acc": "GCST90274766",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0031648580646499998,
+   "mde": 0.060585770801168226,
+   "mde_pct": 22.47504979238111
+  },
+  {
+   "acc": "GCST90274766",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0177322592275,
+   "mde": 0.11259577499609791,
+   "mde_pct": 41.76881165305312
+  },
+  {
+   "acc": "GCST90274767",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0020257014024,
+   "mde": 0.013187322288150895,
+   "mde_pct": 3.8765759860023374
+  },
+  {
+   "acc": "GCST90274767",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0013110037848,
+   "mde": 0.011202357009497855,
+   "mde_pct": 3.2930709677630525
+  },
+  {
+   "acc": "GCST90274767",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0006134235491999999,
+   "mde": 0.0086803776497718,
+   "mde_pct": 3.844616377545238
+  },
+  {
+   "acc": "GCST90274767",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0007041165516,
+   "mde": 0.010249944710369184,
+   "mde_pct": 4.539791572715102
+  },
+  {
+   "acc": "GCST90274767",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0023931523788,
+   "mde": 0.01849905977813755,
+   "mde_pct": 6.862457704637459
+  },
+  {
+   "acc": "GCST90274767",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.00018860313312,
+   "mde": 0.014681749679284997,
+   "mde_pct": 5.446378757218735
+  },
+  {
+   "acc": "GCST90274768",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.001405262456,
+   "mde": 0.011115427142315152,
+   "mde_pct": 3.2675168614613037
+  },
+  {
+   "acc": "GCST90274768",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0011700055675,
+   "mde": 0.009543205400726002,
+   "mde_pct": 2.80534289506089
+  },
+  {
+   "acc": "GCST90274768",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0008118183527,
+   "mde": 0.007534844538040937,
+   "mde_pct": 3.337249585445287
+  },
+  {
+   "acc": "GCST90274768",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00018215568916,
+   "mde": 0.005117537029138643,
+   "mde_pct": 2.266602614396376
+  },
+  {
+   "acc": "GCST90274768",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.000514566364,
+   "mde": 0.0069898190436458235,
+   "mde_pct": 2.5929608383004092
+  },
+  {
+   "acc": "GCST90274768",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.00071919992335,
+   "mde": 0.008780821063850934,
+   "mde_pct": 3.257355448620179
+  },
+  {
+   "acc": "GCST90274769",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0127777928467,
+   "mde": 0.08258116606047403,
+   "mde_pct": 24.275751987478973
+  },
+  {
+   "acc": "GCST90274769",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0127777928467,
+   "mde": 0.08258116606047403,
+   "mde_pct": 24.275751987478973
+  },
+  {
+   "acc": "GCST90274769",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.047267732253700005,
+   "mde": 0.2133187462072001,
+   "mde_pct": 94.48076781857274
+  },
+  {
+   "acc": "GCST90274769",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.047267732253700005,
+   "mde": 0.2133187462072001,
+   "mde_pct": 94.48076781857274
+  },
+  {
+   "acc": "GCST90274769",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.053012453249,
+   "mde": 0.24306000541833406,
+   "mde_pct": 90.16615043557631
+  },
+  {
+   "acc": "GCST90274769",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.053012453249,
+   "mde": 0.24306000541833406,
+   "mde_pct": 90.16615043557631
+  },
+  {
+   "acc": "GCST90274770",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.016539199326,
+   "mde": 0.03548000737036052,
+   "mde_pct": 10.42978563424579
+  },
+  {
+   "acc": "GCST90274770",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.015262940646,
+   "mde": 0.03621610473936995,
+   "mde_pct": 10.646170531930851
+  },
+  {
+   "acc": "GCST90274770",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.015375033954,
+   "mde": 0.048246658991391,
+   "mde_pct": 21.368873890529226
+  },
+  {
+   "acc": "GCST90274770",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.011603857824,
+   "mde": 0.051587150471130654,
+   "mde_pct": 22.848407243826937
+  },
+  {
+   "acc": "GCST90274770",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0107952845256,
+   "mde": 0.054954324317098326,
+   "mde_pct": 20.385994252459515
+  },
+  {
+   "acc": "GCST90274770",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.006755822252999999,
+   "mde": 0.05961426134823098,
+   "mde_pct": 22.114656204253116
+  },
+  {
+   "acc": "GCST90274771",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0002810173464,
+   "mde": 0.009446898778661873,
+   "mde_pct": 2.7770323760465594
+  },
+  {
+   "acc": "GCST90274771",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0004001671688,
+   "mde": 0.011446308469702474,
+   "mde_pct": 3.3647835074064623
+  },
+  {
+   "acc": "GCST90274771",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0037811596831999997,
+   "mde": 0.02836629087387518,
+   "mde_pct": 12.563682234122563
+  },
+  {
+   "acc": "GCST90274771",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00179256173552,
+   "mde": 0.01980383167779148,
+   "mde_pct": 8.771292987303141
+  },
+  {
+   "acc": "GCST90274771",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0042815944104,
+   "mde": 0.03425936746783194,
+   "mde_pct": 12.708941051884045
+  },
+  {
+   "acc": "GCST90274771",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0033271917448,
+   "mde": 0.03170478668287752,
+   "mde_pct": 11.761287344069805
+  },
+  {
+   "acc": "GCST90274772",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0018519436036800003,
+   "mde": 0.012385706462032246,
+   "mde_pct": 3.640931130008853
+  },
+  {
+   "acc": "GCST90274772",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00251944986816,
+   "mde": 0.016120420531327177,
+   "mde_pct": 4.738796379622304
+  },
+  {
+   "acc": "GCST90274772",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 2.1494968056000004e-05,
+   "mde": 0.008544643745788718,
+   "mde_pct": 3.784498625611343
+  },
+  {
+   "acc": "GCST90274772",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00010318670481600001,
+   "mde": 0.00944263850944567,
+   "mde_pct": 4.182228484219066
+  },
+  {
+   "acc": "GCST90274772",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0016846981603200002,
+   "mde": 0.015590203759066081,
+   "mde_pct": 5.783381165658473
+  },
+  {
+   "acc": "GCST90274772",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0015183187041600001,
+   "mde": 0.016193163010024915,
+   "mde_pct": 6.007056444669949
+  },
+  {
+   "acc": "GCST90274773",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.083859835248,
+   "mde": 0.12391399776055284,
+   "mde_pct": 36.42604749864365
+  },
+  {
+   "acc": "GCST90274773",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.11609991792,
+   "mde": 0.1712620814880417,
+   "mde_pct": 50.344600511193725
+  },
+  {
+   "acc": "GCST90274773",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.04661294472000001,
+   "mde": 0.14275168442387226,
+   "mde_pct": 63.2259892370716
+  },
+  {
+   "acc": "GCST90274773",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.05992779902400001,
+   "mde": 0.18901206147881255,
+   "mde_pct": 83.71512121182124
+  },
+  {
+   "acc": "GCST90274773",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.014277167827200002,
+   "mde": 0.16652323409440722,
+   "mde_pct": 61.77387740337163
+  },
+  {
+   "acc": "GCST90274773",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.03627864028800001,
+   "mde": 0.21451805873843924,
+   "mde_pct": 79.57815816743546
+  },
+  {
+   "acc": "GCST90274774",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0097396227552,
+   "mde": 0.022777337729572498,
+   "mde_pct": 6.695679269692495
+  },
+  {
+   "acc": "GCST90274774",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0066909626549999995,
+   "mde": 0.025909520163431978,
+   "mde_pct": 7.616422915867579
+  },
+  {
+   "acc": "GCST90274774",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0022357225760999996,
+   "mde": 0.021751835153207062,
+   "mde_pct": 9.634081032624497
+  },
+  {
+   "acc": "GCST90274774",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0062459289893,
+   "mde": 0.036578816066844724,
+   "mde_pct": 16.201082602149597
+  },
+  {
+   "acc": "GCST90274774",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0036016483178,
+   "mde": 0.028998517842828003,
+   "mde_pct": 10.757363054135551
+  },
+  {
+   "acc": "GCST90274774",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0069673435207999995,
+   "mde": 0.04406950873816554,
+   "mde_pct": 16.34813571104961
+  },
+  {
+   "acc": "GCST90274775",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0048523086106,
+   "mde": 0.03062270804956447,
+   "mde_pct": 9.001922608501562
+  },
+  {
+   "acc": "GCST90274775",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0072386159758,
+   "mde": 0.04415427928723208,
+   "mde_pct": 12.979694817796487
+  },
+  {
+   "acc": "GCST90274775",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00073575590066,
+   "mde": 0.01966743738220487,
+   "mde_pct": 8.710882742061125
+  },
+  {
+   "acc": "GCST90274775",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00130532632032,
+   "mde": 0.02473296291347163,
+   "mde_pct": 10.95444900197998
+  },
+  {
+   "acc": "GCST90274775",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.004425965139199999,
+   "mde": 0.036283387423301436,
+   "mde_pct": 13.459776581058707
+  },
+  {
+   "acc": "GCST90274775",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.000301229203396,
+   "mde": 0.03274921694029773,
+   "mde_pct": 12.148731817083528
+  },
+  {
+   "acc": "GCST90274776",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.000380212111555,
+   "mde": 0.019688327486621752,
+   "mde_pct": 5.787626621347219
+  },
+  {
+   "acc": "GCST90274776",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00210440689609,
+   "mde": 0.02616488715919729,
+   "mde_pct": 7.6914911929423635
+  },
+  {
+   "acc": "GCST90274776",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00364400462816,
+   "mde": 0.03343612745815557,
+   "mde_pct": 14.809157897720544
+  },
+  {
+   "acc": "GCST90274776",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00473148810691,
+   "mde": 0.041022633596323965,
+   "mde_pct": 18.169288864823855
+  },
+  {
+   "acc": "GCST90274776",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0078917810797,
+   "mde": 0.04948187815252191,
+   "mde_pct": 18.355921870635363
+  },
+  {
+   "acc": "GCST90274776",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.00313461168006,
+   "mde": 0.05033437777170328,
+   "mde_pct": 18.672167271753832
+  },
+  {
+   "acc": "GCST90274777",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00044503147062,
+   "mde": 0.005047874124016446,
+   "mde_pct": 1.483884838934091
+  },
+  {
+   "acc": "GCST90274777",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00029982818491199997,
+   "mde": 0.0058955144380731,
+   "mde_pct": 1.7330591606378987
+  },
+  {
+   "acc": "GCST90274777",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00047340074556,
+   "mde": 0.006044159423049082,
+   "mde_pct": 2.6770119047711907
+  },
+  {
+   "acc": "GCST90274777",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00038765505761999996,
+   "mde": 0.0070752152327693526,
+   "mde_pct": 3.133675682794481
+  },
+  {
+   "acc": "GCST90274777",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00188626755636,
+   "mde": 0.01380339001804716,
+   "mde_pct": 5.12054024991103
+  },
+  {
+   "acc": "GCST90274777",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 1.89100775484e-05,
+   "mde": 0.00988360936419105,
+   "mde_pct": 3.666448567893022
+  },
+  {
+   "acc": "GCST90274778",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00071251438882,
+   "mde": 0.01877836300834538,
+   "mde_pct": 5.52013134311542
+  },
+  {
+   "acc": "GCST90274778",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00200551815373,
+   "mde": 0.022175718963394573,
+   "mde_pct": 6.518826015428037
+  },
+  {
+   "acc": "GCST90274778",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0047759212075000005,
+   "mde": 0.03585384792943492,
+   "mde_pct": 15.879987773475008
+  },
+  {
+   "acc": "GCST90274778",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0074791095435,
+   "mde": 0.0474658136210485,
+   "mde_pct": 21.023030538975497
+  },
+  {
+   "acc": "GCST90274778",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0047356217265999995,
+   "mde": 0.04364526890160616,
+   "mde_pct": 16.19075863513726
+  },
+  {
+   "acc": "GCST90274778",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.00072003996882,
+   "mde": 0.03919312888502552,
+   "mde_pct": 14.539181586069283
+  },
+  {
+   "acc": "GCST90274779",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0011240518896899999,
+   "mde": 0.013671691437223648,
+   "mde_pct": 4.01896226963347
+  },
+  {
+   "acc": "GCST90274779",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00147614175972,
+   "mde": 0.01513240121248589,
+   "mde_pct": 4.4483559185919415
+  },
+  {
+   "acc": "GCST90274779",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0007265742237899999,
+   "mde": 0.01729129591736614,
+   "mde_pct": 7.658468577647038
+  },
+  {
+   "acc": "GCST90274779",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.000176168098305,
+   "mde": 0.017787059179276185,
+   "mde_pct": 7.878046530707031
+  },
+  {
+   "acc": "GCST90274779",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.00110421835299,
+   "mde": 0.02497078143977013,
+   "mde_pct": 9.263223836093843
+  },
+  {
+   "acc": "GCST90274779",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0013822446156299998,
+   "mde": 0.0269173867921076,
+   "mde_pct": 9.985341449542718
+  },
+  {
+   "acc": "GCST90274780",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.009858530751,
+   "mde": 0.036225996511279224,
+   "mde_pct": 10.649078340248918
+  },
+  {
+   "acc": "GCST90274780",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0029689209906000004,
+   "mde": 0.03871280208356078,
+   "mde_pct": 11.38010550048034
+  },
+  {
+   "acc": "GCST90274780",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.023841176409000003,
+   "mde": 0.06883325701248214,
+   "mde_pct": 30.48686104537474
+  },
+  {
+   "acc": "GCST90274780",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.019020755622,
+   "mde": 0.07430906528924339,
+   "mde_pct": 32.91214517822437
+  },
+  {
+   "acc": "GCST90274780",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.027717279141,
+   "mde": 0.08499337553025321,
+   "mde_pct": 31.529356180579512
+  },
+  {
+   "acc": "GCST90274780",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.023920727484,
+   "mde": 0.09301322718371793,
+   "mde_pct": 34.504420504357235
+  },
+  {
+   "acc": "GCST90274781",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0081641343494,
+   "mde": 0.050723546755011575,
+   "mde_pct": 14.910811988876958
+  },
+  {
+   "acc": "GCST90274781",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.024029448228,
+   "mde": 0.08254977520965755,
+   "mde_pct": 24.266524259832952
+  },
+  {
+   "acc": "GCST90274781",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.017651157298,
+   "mde": 0.0818455487443011,
+   "mde_pct": 36.25012065457652
+  },
+  {
+   "acc": "GCST90274781",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.043094552364000005,
+   "mde": 0.13228619782936207,
+   "mde_pct": 58.5907322489967
+  },
+  {
+   "acc": "GCST90274781",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.014010544647999999,
+   "mde": 0.1004031488003156,
+   "mde_pct": 37.24580439860363
+  },
+  {
+   "acc": "GCST90274781",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.042732442124,
+   "mde": 0.1622998399738664,
+   "mde_pct": 60.2071565067519
+  },
+  {
+   "acc": "GCST90274782",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0002236647636,
+   "mde": 0.004840680960422297,
+   "mde_pct": 1.4229778538083373
+  },
+  {
+   "acc": "GCST90274782",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0002236647636,
+   "mde": 0.004840680960422297,
+   "mde_pct": 1.4229778538083373
+  },
+  {
+   "acc": "GCST90274782",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00049882528218,
+   "mde": 0.008832181644790191,
+   "mde_pct": 3.911851715565335
+  },
+  {
+   "acc": "GCST90274782",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00109279158924,
+   "mde": 0.01566099158788962,
+   "mde_pct": 6.936392306500804
+  },
+  {
+   "acc": "GCST90274782",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.00036945492251999997,
+   "mde": 0.008724046542372651,
+   "mde_pct": 3.2362942294545327
+  },
+  {
+   "acc": "GCST90274782",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0002466672948,
+   "mde": 0.008150163630001565,
+   "mde_pct": 3.0234051820762966
+  },
+  {
+   "acc": "GCST90274783",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.000256817715,
+   "mde": 0.003869169170659509,
+   "mde_pct": 1.1373899844880782
+  },
+  {
+   "acc": "GCST90274783",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0002519590434,
+   "mde": 0.004123575163379189,
+   "mde_pct": 1.2121757628684502
+  },
+  {
+   "acc": "GCST90274783",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00041359364430000004,
+   "mde": 0.006000971678162086,
+   "mde_pct": 2.657883668880883
+  },
+  {
+   "acc": "GCST90274783",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00019009475070000002,
+   "mde": 0.004528114495939502,
+   "mde_pct": 2.005542138013624
+  },
+  {
+   "acc": "GCST90274783",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0010306868226000001,
+   "mde": 0.01346609247075581,
+   "mde_pct": 4.995415504117172
+  },
+  {
+   "acc": "GCST90274783",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.00067000647,
+   "mde": 0.009833742823436692,
+   "mde_pct": 3.6479499506169266
+  },
+  {
+   "acc": "GCST90274784",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.046576662905999995,
+   "mde": 0.11425179719952155,
+   "mde_pct": 33.585724509003256
+  },
+  {
+   "acc": "GCST90274784",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.04142430866,
+   "mde": 0.14938541314852943,
+   "mde_pct": 43.91368411394366
+  },
+  {
+   "acc": "GCST90274784",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.022676160834,
+   "mde": 0.19881655011450092,
+   "mde_pct": 88.05761633162912
+  },
+  {
+   "acc": "GCST90274784",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0182924607994,
+   "mde": 0.3347436994920419,
+   "mde_pct": 148.26095836752205
+  },
+  {
+   "acc": "GCST90274784",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0106429346676,
+   "mde": 0.23378763106998524,
+   "mde_pct": 86.72644714523345
+  },
+  {
+   "acc": "GCST90274784",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0047652678464,
+   "mde": 0.36442268628982144,
+   "mde_pct": 135.18715552396816
+  },
+  {
+   "acc": "GCST90274785",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00805091429702,
+   "mde": 0.06680499080770116,
+   "mde_pct": 19.638150752024597
+  },
+  {
+   "acc": "GCST90274785",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00805091429702,
+   "mde": 0.06680499080770116,
+   "mde_pct": 19.638150752024597
+  },
+  {
+   "acc": "GCST90274785",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00715541249916,
+   "mde": 0.06379712995643028,
+   "mde_pct": 28.25631563130457
+  },
+  {
+   "acc": "GCST90274785",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.012180234702799999,
+   "mde": 0.08976180044429538,
+   "mde_pct": 39.75629886047157
+  },
+  {
+   "acc": "GCST90274785",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.00385651664192,
+   "mde": 0.0757982534565752,
+   "mde_pct": 28.11831058818852
+  },
+  {
+   "acc": "GCST90274785",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.010694818331,
+   "mde": 0.09591857037047315,
+   "mde_pct": 35.58219391423221
+  },
+  {
+   "acc": "GCST90274786",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.009636805488500001,
+   "mde": 0.04409050647265102,
+   "mde_pct": 12.96094801263295
+  },
+  {
+   "acc": "GCST90274786",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.009113265075500001,
+   "mde": 0.04496421437124884,
+   "mde_pct": 13.217785222225391
+  },
+  {
+   "acc": "GCST90274786",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0043681849294,
+   "mde": 0.036537876064719046,
+   "mde_pct": 16.18294991149722
+  },
+  {
+   "acc": "GCST90274786",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.005173940266,
+   "mde": 0.04345851934390102,
+   "mde_pct": 19.248164302830858
+  },
+  {
+   "acc": "GCST90274786",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.018214057776000003,
+   "mde": 0.08316560356594027,
+   "mde_pct": 30.85132129938825
+  },
+  {
+   "acc": "GCST90274786",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.013671918138000002,
+   "mde": 0.07516489413193218,
+   "mde_pct": 27.8833580214458
+  },
+  {
+   "acc": "GCST90274787",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.015220110065,
+   "mde": 0.0474569659272346,
+   "mde_pct": 13.950560277680516
+  },
+  {
+   "acc": "GCST90274787",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0135768911475,
+   "mde": 0.052374174061545306,
+   "mde_pct": 15.396034237831762
+  },
+  {
+   "acc": "GCST90274787",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0231588522625,
+   "mde": 0.07273867455453635,
+   "mde_pct": 32.21660517047381
+  },
+  {
+   "acc": "GCST90274787",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.024332972560000003,
+   "mde": 0.08990353086043533,
+   "mde_pct": 39.819072520912734
+  },
+  {
+   "acc": "GCST90274787",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0245871158475,
+   "mde": 0.08176487880307681,
+   "mde_pct": 30.33170492124405
+  },
+  {
+   "acc": "GCST90274787",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.02442002477,
+   "mde": 0.0988520002897931,
+   "mde_pct": 36.67038644900319
+  },
+  {
+   "acc": "GCST90274788",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0010813770072,
+   "mde": 0.018177479298842555,
+   "mde_pct": 5.343494167823841
+  },
+  {
+   "acc": "GCST90274788",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0014282994190000001,
+   "mde": 0.024285161490627163,
+   "mde_pct": 7.138922655689081
+  },
+  {
+   "acc": "GCST90274788",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -8.795795474e-05,
+   "mde": 0.006333817811948565,
+   "mde_pct": 2.8053041785394406
+  },
+  {
+   "acc": "GCST90274788",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0008251086617,
+   "mde": 0.016277526212909663,
+   "mde_pct": 7.209460969214813
+  },
+  {
+   "acc": "GCST90274788",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00024619061295,
+   "mde": 0.008377863540529554,
+   "mde_pct": 3.107873313110434
+  },
+  {
+   "acc": "GCST90274788",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.001714790456,
+   "mde": 0.030690845485694368,
+   "mde_pct": 11.385153169462615
+  },
+  {
+   "acc": "GCST90274790",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 6.5097795496e-05,
+   "mde": 0.004745832379135177,
+   "mde_pct": 1.3950959438580193
+  },
+  {
+   "acc": "GCST90274790",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00013534988973599999,
+   "mde": 0.0097570123790971,
+   "mde_pct": 2.868194092588522
+  },
+  {
+   "acc": "GCST90274790",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 7.3418868e-05,
+   "mde": 0.0053476758867754505,
+   "mde_pct": 2.3685331589969647
+  },
+  {
+   "acc": "GCST90274790",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 1.3276939706399997e-05,
+   "mde": 0.001393437783820641,
+   "mde_pct": 0.6171659737532289
+  },
+  {
+   "acc": "GCST90274790",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -8.8009564128e-05,
+   "mde": 0.006474529419518965,
+   "mde_pct": 2.401807704377994
+  },
+  {
+   "acc": "GCST90274790",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.000187868853312,
+   "mde": 0.013576511429824047,
+   "mde_pct": 5.036376798663147
+  },
+  {
+   "acc": "GCST90274791",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -6.644566425000001e-05,
+   "mde": 0.03663976479583726,
+   "mde_pct": 10.770710629248809
+  },
+  {
+   "acc": "GCST90274791",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 2.0087734780800003e-05,
+   "mde": 0.011077497578911378,
+   "mde_pct": 3.256366998628062
+  },
+  {
+   "acc": "GCST90274791",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -9.1416345465e-05,
+   "mde": 0.05040928888259652,
+   "mde_pct": 22.326721882144682
+  },
+  {
+   "acc": "GCST90274791",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 9.003274295700001e-05,
+   "mde": 0.04964649307286905,
+   "mde_pct": 21.988872841339617
+  },
+  {
+   "acc": "GCST90274791",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -7.2749206794e-05,
+   "mde": 0.04011606837160966,
+   "mde_pct": 14.88155753741945
+  },
+  {
+   "acc": "GCST90274791",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 9.0222239373e-05,
+   "mde": 0.04975116408404178,
+   "mde_pct": 18.45581685652502
+  },
+  {
+   "acc": "GCST90274792",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0031593812840000003,
+   "mde": 0.020596852689454187,
+   "mde_pct": 6.054698806816038
+  },
+  {
+   "acc": "GCST90274792",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.004830801130889999,
+   "mde": 0.027565073973359857,
+   "mde_pct": 8.103093371238774
+  },
+  {
+   "acc": "GCST90274792",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0034064303519200003,
+   "mde": 0.028352070549424284,
+   "mde_pct": 12.557383926089923
+  },
+  {
+   "acc": "GCST90274792",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0098098100764,
+   "mde": 0.04960081403419042,
+   "mde_pct": 21.968641189296346
+  },
+  {
+   "acc": "GCST90274792",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0109680860462,
+   "mde": 0.05298993933178392,
+   "mde_pct": 19.65728106168014
+  },
+  {
+   "acc": "GCST90274792",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0161179561796,
+   "mde": 0.07326951737463387,
+   "mde_pct": 27.18024429635344
+  },
+  {
+   "acc": "GCST90274793",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.000999247898,
+   "mde": 0.030128871019680505,
+   "mde_pct": 8.856753124567208
+  },
+  {
+   "acc": "GCST90274793",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0034708951477199997,
+   "mde": 0.04409530080255596,
+   "mde_pct": 12.962357365022493
+  },
+  {
+   "acc": "GCST90274793",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0104983188464,
+   "mde": 0.06625692661276156,
+   "mde_pct": 29.3457814232233
+  },
+  {
+   "acc": "GCST90274793",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0104983188464,
+   "mde": 0.06625692661276156,
+   "mde_pct": 29.3457814232233
+  },
+  {
+   "acc": "GCST90274793",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.009738096478,
+   "mde": 0.06632726885261203,
+   "mde_pct": 24.604930338302477
+  },
+  {
+   "acc": "GCST90274793",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.020739591226199998,
+   "mde": 0.10830172361307794,
+   "mde_pct": 40.17587956077782
+  },
+  {
+   "acc": "GCST90274795",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0054917096043,
+   "mde": 0.03708732255386467,
+   "mde_pct": 10.902275750598502
+  },
+  {
+   "acc": "GCST90274795",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0103410677586,
+   "mde": 0.06426033107498823,
+   "mde_pct": 18.890116647993818
+  },
+  {
+   "acc": "GCST90274795",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0104169969941,
+   "mde": 0.06863299211774762,
+   "mde_pct": 30.398161944343816
+  },
+  {
+   "acc": "GCST90274795",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0138406313993,
+   "mde": 0.08927145371108317,
+   "mde_pct": 39.53911993609227
+  },
+  {
+   "acc": "GCST90274795",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0109286711004,
+   "mde": 0.07462729990820378,
+   "mde_pct": 27.683930717202287
+  },
+  {
+   "acc": "GCST90274795",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0099421510376,
+   "mde": 0.07391139852058201,
+   "mde_pct": 27.4183581393434
+  },
+  {
+   "acc": "GCST90274797",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0005883535526800001,
+   "mde": 0.007717716037627341,
+   "mde_pct": 2.268717788533426
+  },
+  {
+   "acc": "GCST90274797",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00055861223073,
+   "mde": 0.007681738191432643,
+   "mde_pct": 2.2581416570384243
+  },
+  {
+   "acc": "GCST90274797",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00011705737702600001,
+   "mde": 0.0036117133514889034,
+   "mde_pct": 1.599659929830136
+  },
+  {
+   "acc": "GCST90274797",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00035769273811,
+   "mde": 0.006447668457754615,
+   "mde_pct": 2.855729641015897
+  },
+  {
+   "acc": "GCST90274797",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.00024785250697,
+   "mde": 0.005376602942355843,
+   "mde_pct": 1.994518139248966
+  },
+  {
+   "acc": "GCST90274797",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0007191113625800001,
+   "mde": 0.010929643166976049,
+   "mde_pct": 4.054487896125077
+  },
+  {
+   "acc": "GCST90274798",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.002775656404,
+   "mde": 0.02356908799093883,
+   "mde_pct": 6.928424021284835
+  },
+  {
+   "acc": "GCST90274798",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0026509480955,
+   "mde": 0.03095025138978222,
+   "mde_pct": 9.098208011960915
+  },
+  {
+   "acc": "GCST90274798",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.004865999279999999,
+   "mde": 0.03407109437796222,
+   "mde_pct": 15.090390387548021
+  },
+  {
+   "acc": "GCST90274798",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0023703893315,
+   "mde": 0.045667202417339146,
+   "mde_pct": 20.226409657993536
+  },
+  {
+   "acc": "GCST90274798",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.019299126929999997,
+   "mde": 0.05016488293023148,
+   "mde_pct": 18.609291039409904
+  },
+  {
+   "acc": "GCST90274798",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.018204649679999997,
+   "mde": 0.062081987670199845,
+   "mde_pct": 23.030090162207323
+  },
+  {
+   "acc": "GCST90274799",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00229553102384,
+   "mde": 0.03553403569628183,
+   "mde_pct": 10.445667926818457
+  },
+  {
+   "acc": "GCST90274799",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00229553102384,
+   "mde": 0.03553403569628183,
+   "mde_pct": 10.445667926818457
+  },
+  {
+   "acc": "GCST90274799",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0086497485652,
+   "mde": 0.07441075622176556,
+   "mde_pct": 32.95718499566052
+  },
+  {
+   "acc": "GCST90274799",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0086497485652,
+   "mde": 0.07441075622176556,
+   "mde_pct": 32.95718499566052
+  },
+  {
+   "acc": "GCST90274799",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.004645934209400001,
+   "mde": 0.0692788864195811,
+   "mde_pct": 25.69986980855211
+  },
+  {
+   "acc": "GCST90274799",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.004645934209400001,
+   "mde": 0.0692788864195811,
+   "mde_pct": 25.69986980855211
+  },
+  {
+   "acc": "GCST90274800",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0012331840484999998,
+   "mde": 0.008707748070146716,
+   "mde_pct": 2.5597499115661795
+  },
+  {
+   "acc": "GCST90274800",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0009548372406199999,
+   "mde": 0.009263853094011622,
+   "mde_pct": 2.7232238400942603
+  },
+  {
+   "acc": "GCST90274800",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0012078480929499998,
+   "mde": 0.009785064497810839,
+   "mde_pct": 4.333891996577938
+  },
+  {
+   "acc": "GCST90274800",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0018038791960499998,
+   "mde": 0.01481549329994159,
+   "mde_pct": 6.561913603363168
+  },
+  {
+   "acc": "GCST90274800",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0014311437805499998,
+   "mde": 0.012663965031453785,
+   "mde_pct": 4.697856293435305
+  },
+  {
+   "acc": "GCST90274800",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.00050202261335,
+   "mde": 0.014154707006884253,
+   "mde_pct": 5.2508656829724645
+  },
+  {
+   "acc": "GCST90274802",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00059978806294,
+   "mde": 0.027180623870195594,
+   "mde_pct": 7.990079523152129
+  },
+  {
+   "acc": "GCST90274802",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00249991295914,
+   "mde": 0.03775719140303631,
+   "mde_pct": 11.099191958281018
+  },
+  {
+   "acc": "GCST90274802",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.010768142577200001,
+   "mde": 0.05937573504970099,
+   "mde_pct": 26.298040547448814
+  },
+  {
+   "acc": "GCST90274802",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0147608403954,
+   "mde": 0.0813570787187731,
+   "mde_pct": 36.03377294070323
+  },
+  {
+   "acc": "GCST90274802",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.012604419372800001,
+   "mde": 0.07520392853619157,
+   "mde_pct": 27.89783832214586
+  },
+  {
+   "acc": "GCST90274802",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0107155910266,
+   "mde": 0.08535553851852587,
+   "mde_pct": 31.66370507284827
+  },
+  {
+   "acc": "GCST90274803",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0008777108453399999,
+   "mde": 0.01063106631624207,
+   "mde_pct": 3.125133024478546
+  },
+  {
+   "acc": "GCST90274803",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00136037104196,
+   "mde": 0.016833583553283328,
+   "mde_pct": 4.948439443211048
+  },
+  {
+   "acc": "GCST90274803",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0021688609866,
+   "mde": 0.024196896689431382,
+   "mde_pct": 10.717020508941069
+  },
+  {
+   "acc": "GCST90274803",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.007084662428199999,
+   "mde": 0.07627398429998797,
+   "mde_pct": 33.782425264420525
+  },
+  {
+   "acc": "GCST90274803",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0007093438828,
+   "mde": 0.012621327434504786,
+   "mde_pct": 4.682039343320051
+  },
+  {
+   "acc": "GCST90274803",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0053469170972,
+   "mde": 0.05912449943513805,
+   "mde_pct": 21.93297289416864
+  },
+  {
+   "acc": "GCST90274804",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0003473925483,
+   "mde": 0.0036656337086200526,
+   "mde_pct": 1.0775582258337073
+  },
+  {
+   "acc": "GCST90274804",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00042958102110000006,
+   "mde": 0.005052628291584112,
+   "mde_pct": 1.4852823851093901
+  },
+  {
+   "acc": "GCST90274804",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00040303429949999997,
+   "mde": 0.004965311983007618,
+   "mde_pct": 2.1991807890978756
+  },
+  {
+   "acc": "GCST90274804",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 3.876696642e-05,
+   "mde": 0.005998516441079097,
+   "mde_pct": 2.656796222564504
+  },
+  {
+   "acc": "GCST90274804",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0008563035054,
+   "mde": 0.00804461159612355,
+   "mde_pct": 2.9842493343297862
+  },
+  {
+   "acc": "GCST90274804",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0007656474483,
+   "mde": 0.009587302332955648,
+   "mde_pct": 3.556529766947109
+  },
+  {
+   "acc": "GCST90274805",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0028494165039999997,
+   "mde": 0.044457225622072834,
+   "mde_pct": 13.068749628244724
+  },
+  {
+   "acc": "GCST90274805",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0053853854824,
+   "mde": 0.054040859723492825,
+   "mde_pct": 15.885977038359622
+  },
+  {
+   "acc": "GCST90274805",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0028481032931999997,
+   "mde": 0.049175594085838645,
+   "mde_pct": 21.780307496517995
+  },
+  {
+   "acc": "GCST90274805",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0032042594452000002,
+   "mde": 0.05718786525970699,
+   "mde_pct": 25.329013580428718
+  },
+  {
+   "acc": "GCST90274805",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.016688149016,
+   "mde": 0.08635680178164351,
+   "mde_pct": 32.03513620917405
+  },
+  {
+   "acc": "GCST90274805",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.021455689728,
+   "mde": 0.10688592135393071,
+   "mde_pct": 39.65066999672146
+  },
+  {
+   "acc": "GCST90274808",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0031703902362,
+   "mde": 0.03502632024358781,
+   "mde_pct": 10.29641870937843
+  },
+  {
+   "acc": "GCST90274808",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0031703902362,
+   "mde": 0.03502632024358781,
+   "mde_pct": 10.29641870937843
+  },
+  {
+   "acc": "GCST90274808",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00076388033502,
+   "mde": 0.032845283163790304,
+   "mde_pct": 14.54746771068639
+  },
+  {
+   "acc": "GCST90274808",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00076388033502,
+   "mde": 0.032845283163790304,
+   "mde_pct": 14.54746771068639
+  },
+  {
+   "acc": "GCST90274808",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0084026861028,
+   "mde": 0.08231465376641632,
+   "mde_pct": 30.53565082326469
+  },
+  {
+   "acc": "GCST90274808",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0084026861028,
+   "mde": 0.08231465376641632,
+   "mde_pct": 30.53565082326469
+  },
+  {
+   "acc": "GCST90274815",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0045803645539999995,
+   "mde": 0.03893746017056382,
+   "mde_pct": 11.446146515184267
+  },
+  {
+   "acc": "GCST90274815",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0063710317625,
+   "mde": 0.05392809828100199,
+   "mde_pct": 15.852829421993283
+  },
+  {
+   "acc": "GCST90274815",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.007137448827499999,
+   "mde": 0.060152778351163144,
+   "mde_pct": 26.642199928917865
+  },
+  {
+   "acc": "GCST90274815",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.008244581401999998,
+   "mde": 0.06984042021309382,
+   "mde_pct": 30.93294257456193
+  },
+  {
+   "acc": "GCST90274815",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.007555039778499999,
+   "mde": 0.06481123691432336,
+   "mde_pct": 24.042539320588112
+  },
+  {
+   "acc": "GCST90274815",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.006828848506999999,
+   "mde": 0.06079007933656776,
+   "mde_pct": 22.550840600113553
+  },
+  {
+   "acc": "GCST90274816",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0004877116045900001,
+   "mde": 0.013087832655674111,
+   "mde_pct": 3.847329781830757
+  },
+  {
+   "acc": "GCST90274816",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0004877116045900001,
+   "mde": 0.013087832655674111,
+   "mde_pct": 3.847329781830757
+  },
+  {
+   "acc": "GCST90274816",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0010357414424,
+   "mde": 0.023914158308645114,
+   "mde_pct": 10.591793168243502
+  },
+  {
+   "acc": "GCST90274816",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0010357414424,
+   "mde": 0.023914158308645114,
+   "mde_pct": 10.591793168243502
+  },
+  {
+   "acc": "GCST90274816",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0023867035661,
+   "mde": 0.0421009676937063,
+   "mde_pct": 15.617880778125421
+  },
+  {
+   "acc": "GCST90274816",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0023867035661,
+   "mde": 0.0421009676937063,
+   "mde_pct": 15.617880778125421
+  },
+  {
+   "acc": "GCST90274817",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0037774621306,
+   "mde": 0.035231363106744906,
+   "mde_pct": 10.356693587177555
+  },
+  {
+   "acc": "GCST90274817",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0027534723997,
+   "mde": 0.03574111079659826,
+   "mde_pct": 10.506540205788008
+  },
+  {
+   "acc": "GCST90274817",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0013278823453899999,
+   "mde": 0.02555086902873199,
+   "mde_pct": 11.316706886705427
+  },
+  {
+   "acc": "GCST90274817",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00151218882846,
+   "mde": 0.028774000270736275,
+   "mde_pct": 12.74426034808198
+  },
+  {
+   "acc": "GCST90274817",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0030071560234999997,
+   "mde": 0.043951196817013156,
+   "mde_pct": 16.304246423453378
+  },
+  {
+   "acc": "GCST90274817",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0056987058577,
+   "mde": 0.06228587271654989,
+   "mde_pct": 23.105723871377705
+  },
+  {
+   "acc": "GCST90274818",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 7.5215663182e-05,
+   "mde": 0.009531240026782682,
+   "mde_pct": 2.8018255258574474
+  },
+  {
+   "acc": "GCST90274818",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 6.1355315816e-05,
+   "mde": 0.007799741103443612,
+   "mde_pct": 2.292830067997418
+  },
+  {
+   "acc": "GCST90274818",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00015450117412,
+   "mde": 0.019571832744011478,
+   "mde_pct": 8.668538598453818
+  },
+  {
+   "acc": "GCST90274818",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 3.711082918e-05,
+   "mde": 0.0049136234289908634,
+   "mde_pct": 2.176287469322823
+  },
+  {
+   "acc": "GCST90274818",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0004168306917,
+   "mde": 0.052751615123708635,
+   "mde_pct": 19.568871714528314
+  },
+  {
+   "acc": "GCST90274818",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.00058589197922,
+   "mde": 0.0741501735529636,
+   "mde_pct": 27.50693472541285
+  },
+  {
+   "acc": "GCST90274820",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.014063719397,
+   "mde": 0.04225043929581787,
+   "mde_pct": 12.420037578014105
+  },
+  {
+   "acc": "GCST90274820",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0143184301585,
+   "mde": 0.04625434701059516,
+   "mde_pct": 13.597035618868956
+  },
+  {
+   "acc": "GCST90274820",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0067918758764999995,
+   "mde": 0.03281792124690458,
+   "mde_pct": 14.535348874614476
+  },
+  {
+   "acc": "GCST90274820",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0068397420572,
+   "mde": 0.03993734189849325,
+   "mde_pct": 17.688603530124904
+  },
+  {
+   "acc": "GCST90274820",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0174045582685,
+   "mde": 0.06065658885144919,
+   "mde_pct": 22.501320634283704
+  },
+  {
+   "acc": "GCST90274820",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.016168946280499998,
+   "mde": 0.06728159622563706,
+   "mde_pct": 24.958950018886554
+  },
+  {
+   "acc": "GCST90274821",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0006033263883599999,
+   "mde": 0.018623490305516886,
+   "mde_pct": 5.474604602541887
+  },
+  {
+   "acc": "GCST90274821",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0042653050277,
+   "mde": 0.030600600250838994,
+   "mde_pct": 8.995423748477526
+  },
+  {
+   "acc": "GCST90274821",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00081330488076,
+   "mde": 0.023401182837958022,
+   "mde_pct": 10.36459177500292
+  },
+  {
+   "acc": "GCST90274821",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00352283466368,
+   "mde": 0.03167909454189926,
+   "mde_pct": 14.030952409632972
+  },
+  {
+   "acc": "GCST90274821",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0058010865398,
+   "mde": 0.04131233871325122,
+   "mde_pct": 15.32532898965992
+  },
+  {
+   "acc": "GCST90274821",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0057676159878,
+   "mde": 0.05257683494128681,
+   "mde_pct": 19.504034818823154
+  },
+  {
+   "acc": "GCST90274822",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -9.3717210972e-05,
+   "mde": 0.00215418780296928,
+   "mde_pct": 0.6332500657721313
+  },
+  {
+   "acc": "GCST90274822",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.000130718010563,
+   "mde": 0.0027401947415471597,
+   "mde_pct": 0.8055140308200567
+  },
+  {
+   "acc": "GCST90274822",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00169812347523,
+   "mde": 0.017044554720329744,
+   "mde_pct": 7.549184709431215
+  },
+  {
+   "acc": "GCST90274822",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00164161171279,
+   "mde": 0.01657745462540444,
+   "mde_pct": 7.342301927672291
+  },
+  {
+   "acc": "GCST90274822",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00133554828239,
+   "mde": 0.013750971864020195,
+   "mde_pct": 5.10109507976296
+  },
+  {
+   "acc": "GCST90274822",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0013035711593100002,
+   "mde": 0.013686348605275152,
+   "mde_pct": 5.077122273296449
+  },
+  {
+   "acc": "GCST90274823",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0108052982625,
+   "mde": 0.0427975909816556,
+   "mde_pct": 12.580879562434633
+  },
+  {
+   "acc": "GCST90274823",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.017667484639000003,
+   "mde": 0.05861914314959368,
+   "mde_pct": 17.231819901598215
+  },
+  {
+   "acc": "GCST90274823",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00817893398575,
+   "mde": 0.05941665333536483,
+   "mde_pct": 26.316163619687316
+  },
+  {
+   "acc": "GCST90274823",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.004015360709,
+   "mde": 0.07588037019693311,
+   "mde_pct": 33.60809008131046
+  },
+  {
+   "acc": "GCST90274823",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.019107166268,
+   "mde": 0.08421291339319721,
+   "mde_pct": 31.239833984865147
+  },
+  {
+   "acc": "GCST90274823",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.024065177696,
+   "mde": 0.10662057326938504,
+   "mde_pct": 39.55223580444142
+  },
+  {
+   "acc": "GCST90274824",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00500778416534,
+   "mde": 0.029082904583221842,
+   "mde_pct": 8.549278393826501
+  },
+  {
+   "acc": "GCST90274824",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.013863961091400001,
+   "mde": 0.049430267079293606,
+   "mde_pct": 14.530636482089053
+  },
+  {
+   "acc": "GCST90274824",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.013313989745000001,
+   "mde": 0.047565500457412334,
+   "mde_pct": 21.067182724418736
+  },
+  {
+   "acc": "GCST90274824",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.013886948041,
+   "mde": 0.06707127673313645,
+   "mde_pct": 29.706464326222523
+  },
+  {
+   "acc": "GCST90274824",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.014582817899600002,
+   "mde": 0.0609996919606944,
+   "mde_pct": 22.628599025929717
+  },
+  {
+   "acc": "GCST90274824",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0239163771592,
+   "mde": 0.09341537090132883,
+   "mde_pct": 34.653600748455474
+  },
+  {
+   "acc": "GCST90274825",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0025983919054000004,
+   "mde": 0.016167818998305723,
+   "mde_pct": 4.752729743412727
+  },
+  {
+   "acc": "GCST90274825",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00275521614835,
+   "mde": 0.01790388796196377,
+   "mde_pct": 5.263068620973019
+  },
+  {
+   "acc": "GCST90274825",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0008464937266,
+   "mde": 0.011178308933540906,
+   "mde_pct": 4.950972334744148
+  },
+  {
+   "acc": "GCST90274825",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0006232067382,
+   "mde": 0.012500146767086355,
+   "mde_pct": 5.5364260544266495
+  },
+  {
+   "acc": "GCST90274825",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00077589103985,
+   "mde": 0.015066031594354561,
+   "mde_pct": 5.58893294215837
+  },
+  {
+   "acc": "GCST90274825",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0008482547994000001,
+   "mde": 0.017925591421348936,
+   "mde_pct": 6.649722441839902
+  },
+  {
+   "acc": "GCST90274826",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0022000594914,
+   "mde": 0.014023295401753653,
+   "mde_pct": 4.1223205902763915
+  },
+  {
+   "acc": "GCST90274826",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0022923949914,
+   "mde": 0.015131649029302854,
+   "mde_pct": 4.448134805070885
+  },
+  {
+   "acc": "GCST90274826",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.0006918034199399999,
+   "mde": 0.01139534326250092,
+   "mde_pct": 5.047098767173174
+  },
+  {
+   "acc": "GCST90274826",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00293663085516,
+   "mde": 0.019851219500660287,
+   "mde_pct": 8.79228147504508
+  },
+  {
+   "acc": "GCST90274826",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.00057063339,
+   "mde": 0.01578037156254176,
+   "mde_pct": 5.853926291939861
+  },
+  {
+   "acc": "GCST90274826",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.00294715710216,
+   "mde": 0.023517028301818503,
+   "mde_pct": 8.723935918663186
+  },
+  {
+   "acc": "GCST90274827",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00088435188993,
+   "mde": 0.010294035573921657,
+   "mde_pct": 3.0260586821916515
+  },
+  {
+   "acc": "GCST90274827",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0020851322022,
+   "mde": 0.02482550618078504,
+   "mde_pct": 7.297763639799405
+  },
+  {
+   "acc": "GCST90274827",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.000137407273227,
+   "mde": 0.005247775735965825,
+   "mde_pct": 2.3242864946906
+  },
+  {
+   "acc": "GCST90274827",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0015986296476600001,
+   "mde": 0.019645573772538446,
+   "mde_pct": 8.701199155103593
+  },
+  {
+   "acc": "GCST90274827",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0008251725285,
+   "mde": 0.010802907024252411,
+   "mde_pct": 4.007473538124152
+  },
+  {
+   "acc": "GCST90274827",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0018738745959000001,
+   "mde": 0.022894511341530553,
+   "mde_pct": 8.493005462649187
+  },
+  {
+   "acc": "GCST90274830",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0032493065751600003,
+   "mde": 0.02916691404823215,
+   "mde_pct": 8.57397401190118
+  },
+  {
+   "acc": "GCST90274830",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.007594842745680001,
+   "mde": 0.04818623529500718,
+   "mde_pct": 14.164938000212896
+  },
+  {
+   "acc": "GCST90274830",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.00575735382312,
+   "mde": 0.04337674172398825,
+   "mde_pct": 19.21194426845925
+  },
+  {
+   "acc": "GCST90274830",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00838299935532,
+   "mde": 0.06506061246491368,
+   "mde_pct": 28.81592325908848
+  },
+  {
+   "acc": "GCST90274830",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.010796442999600002,
+   "mde": 0.06035314760199852,
+   "mde_pct": 22.3887553058199
+  },
+  {
+   "acc": "GCST90274830",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.00601045711704,
+   "mde": 0.08805598708537771,
+   "mde_pct": 32.66547025961039
+  },
+  {
+   "acc": "GCST90274831",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0033629162096,
+   "mde": 0.032730739304291365,
+   "mde_pct": 9.621604387808596
+  },
+  {
+   "acc": "GCST90274831",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0038920434376000005,
+   "mde": 0.039065169510114295,
+   "mde_pct": 11.483688250198542
+  },
+  {
+   "acc": "GCST90274831",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00145118142984,
+   "mde": 0.02185324732486838,
+   "mde_pct": 9.678997384398869
+  },
+  {
+   "acc": "GCST90274831",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.0039969213812,
+   "mde": 0.04302833828711746,
+   "mde_pct": 19.057633291053595
+  },
+  {
+   "acc": "GCST90274831",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.007861002982,
+   "mde": 0.07516694995660511,
+   "mde_pct": 27.884120655332893
+  },
+  {
+   "acc": "GCST90274831",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0107094887724,
+   "mde": 0.10273988014642452,
+   "mde_pct": 38.112644131113946
+  },
+  {
+   "acc": "GCST90274832",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": 9.189041115100001e-05,
+   "mde": 0.00737054078079072,
+   "mde_pct": 2.166661341122847
+  },
+  {
+   "acc": "GCST90274832",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0018690121912,
+   "mde": 0.028615258986143092,
+   "mde_pct": 8.411808204505041
+  },
+  {
+   "acc": "GCST90274832",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0016856515291000002,
+   "mde": 0.026202803433030213,
+   "mde_pct": 11.605454426153326
+  },
+  {
+   "acc": "GCST90274832",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0021235145162000002,
+   "mde": 0.033277581666288754,
+   "mde_pct": 14.738936557982166
+  },
+  {
+   "acc": "GCST90274832",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.00101711292298,
+   "mde": 0.020078256110763304,
+   "mde_pct": 7.448280344811332
+  },
+  {
+   "acc": "GCST90274832",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0031035930541000005,
+   "mde": 0.04838317984902737,
+   "mde_pct": 17.948345986870777
+  },
+  {
+   "acc": "GCST90274833",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.000202743054,
+   "mde": 0.0046674116379321,
+   "mde_pct": 1.3720432000553213
+  },
+  {
+   "acc": "GCST90274833",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -6.0028791120000004e-05,
+   "mde": 0.00529904677802988,
+   "mde_pct": 1.5577201375347656
+  },
+  {
+   "acc": "GCST90274833",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0007049086257600001,
+   "mde": 0.011175547595984754,
+   "mde_pct": 4.94974931380881
+  },
+  {
+   "acc": "GCST90274833",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0033276761928000003,
+   "mde": 0.047648884450216596,
+   "mde_pct": 21.104114235615004
+  },
+  {
+   "acc": "GCST90274833",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0016832734416000002,
+   "mde": 0.024754233210918613,
+   "mde_pct": 9.182892560919312
+  },
+  {
+   "acc": "GCST90274833",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0046302179472,
+   "mde": 0.06622056102578407,
+   "mde_pct": 24.56534573469867
+  },
+  {
+   "acc": "GCST90274834",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.00140962254735,
+   "mde": 0.039191775547025715,
+   "mde_pct": 11.520905655798368
+  },
+  {
+   "acc": "GCST90274834",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.00140962254735,
+   "mde": 0.039191775547025715,
+   "mde_pct": 11.520905655798368
+  },
+  {
+   "acc": "GCST90274834",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": -0.000145953817208,
+   "mde": 0.010023391520817014,
+   "mde_pct": 4.439449152364269
+  },
+  {
+   "acc": "GCST90274834",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.000145953817208,
+   "mde": 0.010023391520817014,
+   "mde_pct": 4.439449152364269
+  },
+  {
+   "acc": "GCST90274834",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.000189739403952,
+   "mde": 0.012170987472755706,
+   "mde_pct": 4.514980099376019
+  },
+  {
+   "acc": "GCST90274834",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.000189739403952,
+   "mde": 0.012170987472755706,
+   "mde_pct": 4.514980099376019
+  },
+  {
+   "acc": "GCST90274835",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.008318052035520001,
+   "mde": 0.03812872701063653,
+   "mde_pct": 11.20840943116116
+  },
+  {
+   "acc": "GCST90274835",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.007551249701040001,
+   "mde": 0.047794178701729466,
+   "mde_pct": 14.049688130569544
+  },
+  {
+   "acc": "GCST90274835",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.013595990673600001,
+   "mde": 0.0663017202714014,
+   "mde_pct": 29.36562093258168
+  },
+  {
+   "acc": "GCST90274835",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.042113281212,
+   "mde": 0.14342677296943704,
+   "mde_pct": 63.52499195138782
+  },
+  {
+   "acc": "GCST90274835",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0277122635736,
+   "mde": 0.0958382978669434,
+   "mde_pct": 35.5524158245928
+  },
+  {
+   "acc": "GCST90274835",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0445516419744,
+   "mde": 0.15451726325494256,
+   "mde_pct": 57.320112288978784
+  },
+  {
+   "acc": "GCST90274836",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -6.3692528354e-05,
+   "mde": 0.004879205989586576,
+   "mde_pct": 1.4343027611439585
+  },
+  {
+   "acc": "GCST90274836",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -6.3692528354e-05,
+   "mde": 0.004879205989586576,
+   "mde_pct": 1.4343027611439585
+  },
+  {
+   "acc": "GCST90274836",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 1.3202779226e-05,
+   "mde": 0.005843701332994769,
+   "mde_pct": 2.58822723581678
+  },
+  {
+   "acc": "GCST90274836",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.00023496583928999998,
+   "mde": 0.011360748465119364,
+   "mde_pct": 5.031776424072757
+  },
+  {
+   "acc": "GCST90274836",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": 0.0008522003480900001,
+   "mde": 0.017033574139536524,
+   "mde_pct": 6.318817469281366
+  },
+  {
+   "acc": "GCST90274836",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": 0.0015496561808000001,
+   "mde": 0.030511944251043064,
+   "mde_pct": 11.318787517865937
+  },
+  {
+   "acc": "GCST90274838",
+   "outcome": "FG_ILD",
+   "strategy": "ALL",
+   "indirect": -0.006526336652700001,
+   "mde": 0.09461805289825544,
+   "mde_pct": 27.814143288000825
+  },
+  {
+   "acc": "GCST90274838",
+   "outcome": "FG_ILD",
+   "strategy": "LEAD",
+   "indirect": -0.006526336652700001,
+   "mde": 0.09461805289825544,
+   "mde_pct": 27.814143288000825
+  },
+  {
+   "acc": "GCST90274838",
+   "outcome": "UKB_ILD",
+   "strategy": "ALL",
+   "indirect": 0.0019687039032,
+   "mde": 0.03745279153173216,
+   "mde_pct": 16.58817409994489
+  },
+  {
+   "acc": "GCST90274838",
+   "outcome": "UKB_ILD",
+   "strategy": "LEAD",
+   "indirect": 0.0019687039032,
+   "mde": 0.03745279153173216,
+   "mde_pct": 16.58817409994489
+  },
+  {
+   "acc": "GCST90274838",
+   "outcome": "UKB_PF",
+   "strategy": "ALL",
+   "indirect": -0.0121054702788,
+   "mde": 0.17580391832943437,
+   "mde_pct": 65.21666335015998
+  },
+  {
+   "acc": "GCST90274838",
+   "outcome": "UKB_PF",
+   "strategy": "LEAD",
+   "indirect": -0.0121054702788,
+   "mde": 0.17580391832943437,
+   "mde_pct": 65.21666335015998
+  }
+ ]
+}

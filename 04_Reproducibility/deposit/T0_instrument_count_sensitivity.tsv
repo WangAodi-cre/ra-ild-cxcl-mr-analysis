@@ -1,0 +1,13 @@
+threshold	outcome	n_ivs_original_indep_pairwise	OR_original	n_ivs_enumerable_clump	OR_enumerable
+r2<0.001	FinnGen ILD	18	1.6249	18	1.6249
+r2<0.001	UK Biobank ILD	16	1.6494		
+r2<0.001	UK Biobank PF	17	1.6092		
+r2<0.01	FinnGen ILD	37	1.3679	36	1.3931
+r2<0.01	UK Biobank ILD	32	1.4289		
+r2<0.01	UK Biobank PF	33	1.3708		
+r2<0.1	FinnGen ILD	60	1.3792	53	1.4052
+r2<0.1	UK Biobank ILD	54	1.3416		
+r2<0.1	UK Biobank PF	56	1.2721		
+r2<0.2	FinnGen ILD	78	1.3771	67	1.4148
+r2<0.2	UK Biobank ILD	71	1.302		
+r2<0.2	UK Biobank PF	NA	1.3047		

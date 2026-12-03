@@ -1,0 +1,27 @@
+table,content,deposited_as
+S1,Step-1 full panel (87 estimable SCALLOP proteins),TableS1_step1_full_panel.tsv
+S2,"Mediation MDE, full 382-cell family",SupplementaryTableS2_mediation_mde_full.csv
+S3,"Mediation MDE, top 30 most precisely resolved cells",TableS3_mediation_mde_top30.md
+S4,This index,SupplementaryTableS4_number_index.csv
+S5,Primary enumerable estimates (deposit of main-text Table 2),TableS5_primary_enumerable.csv
+S6,Weight sensitivity of mediation estimates,TableS6_weight_sensitivity.csv
+S7,"Mediation uncertainty, exact product variance",SupplementaryTableS7_mediation_uncertainty.csv
+S8,MDE stratified by endpoint,SupplementaryTableS8_mde_stratified.csv
+S9,GSE244596 CXCL-only directional family (three genes),SupplementaryTableS9_GSE244596_directional.csv
+S10,E-value analysis,SupplementaryTableS10_Evalue.csv
+S11,ILD external validation,SupplementaryTableS11_ILD_external_validation.csv
+S12,Sample-level single-cell robustness (four consolidated extracts),SupplementaryTableS12_sample_level_robustness.csv
+S13,Exploratory and secondary products,SupplementaryTableS23_exploratory_secondary.xlsx
+S14,Integrated public-data sample and parameter audit,SupplementaryTableS14_sample_parameter_audit.csv
+S15,Mechanistic evidence matrix (layer-level synthesis),Integration_evidence_matrix.tsv
+S16,LD-pruning sensitivity of the RA liability estimates,T0c_dense_reproduced.tsv; T0_instrument_count_sensitivity.tsv
+S17,Original-run dense-instrument sensitivity,T0_instrument_count_sensitivity.tsv
+S18,"FinnGen subtype estimates, original dense set",Integration_original_S18.tsv
+S19,Enumerable-set subtype decomposition,SupplementaryTableS19_subtype_enumerable.csv
+S20,Step-1 proteins associated with RA liability,TableS1_step1_full_panel.tsv
+S21,CXCL mediation cells and detectability,SupplementaryTableS2_mediation_mde_full.csv
+S22,Target-disease association ordering and tractability,SupplementaryTableS22_open_targets.csv
+S23,Peripheral-blood transcriptome reanalysis for GSE244596,SupplementaryTableS23_GSE244596_15gene.csv
+S24,Multivariable MR for RA liability and ever-smoking,SupplementaryTableS24_mvmr.csv
+S25,Comparison with published RA-to-ILD estimates,SupplementaryTableS25_published_comparison.csv
+S26,Evidence-layer index,SupplementaryTableS26_evidence_layer_index.csv

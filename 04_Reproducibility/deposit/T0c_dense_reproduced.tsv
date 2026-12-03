@@ -1,0 +1,5 @@
+threshold	outcome	n_ivs	OR	ci_low	ci_high	weighting	source
+r2<0.001	FinnGen ILD	18	1.6249	1.4467	1.8251	standard	PLINK rebuild, IVW w=b^2/se^2
+r2<0.01	FinnGen ILD	36	1.3931	1.2999	1.4931	standard	PLINK rebuild, IVW w=b^2/se^2
+r2<0.1	FinnGen ILD	53	1.4052	1.3282	1.4866	standard	PLINK rebuild, IVW w=b^2/se^2
+r2<0.2	FinnGen ILD	67	1.4148	1.3468	1.4863	standard	PLINK rebuild, IVW w=b^2/se^2
