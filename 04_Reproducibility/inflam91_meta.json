@@ -1,0 +1,639 @@
+{
+ "GCST90274758": {
+  "trait": "Eukaryotic translation initiation factor 4E-binding protein 1 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['OBA_2050337']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274759": {
+  "trait": "Adenosine deaminase levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010761']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274760": {
+  "trait": "Artemin levels",
+  "assembly": "GRCh37",
+  "n": "11778",
+  "efo": "['EFO_0020162']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274761": {
+  "trait": "Axin-1 levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0010763']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274762": {
+  "trait": "Beta-nerve growth factor levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0008035']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274763": {
+  "trait": "Caspase 8 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0010764']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274764": {
+  "trait": "Eotaxin levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0008122']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274765": {
+  "trait": "C-C motif chemokine 19 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008047']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274766": {
+  "trait": "C-C motif chemokine 20 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010910']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274767": {
+  "trait": "C-C motif chemokine 23 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008049']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274768": {
+  "trait": "C-C motif chemokine 25 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008050']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274769": {
+  "trait": "C-C motif chemokine 28 levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0020199']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274770": {
+  "trait": "C-C motif chemokine 4 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0021848']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274771": {
+  "trait": "Natural killer cell receptor 2B4 levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['EFO_0021882']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274772": {
+  "trait": "CD40L receptor levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010586']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274773": {
+  "trait": "T-cell surface glycoprotein CD5 levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['EFO_0803134']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274774": {
+  "trait": "T-cell surface glycoprotein CD6 isoform levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['OBA_2050336']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274775": {
+  "trait": "CUB domain-containing protein 1 levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0802432']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274776": {
+  "trait": "Macrophage colony-stimulating factor 1 levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0020546']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274777": {
+  "trait": "Cystatin D levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008103']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274778": {
+  "trait": "Fractalkine levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0020395']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274779": {
+  "trait": "C-X-C motif chemokine 1 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010777']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274780": {
+  "trait": "C-X-C motif chemokine 10 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0008056']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274781": {
+  "trait": "C-X-C motif chemokine 11 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008057']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274782": {
+  "trait": "C-X-C motif chemokine 5 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008058']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274783": {
+  "trait": "C-X-C motif chemokine 6 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0008059']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274784": {
+  "trait": "C-X-C motif chemokine 9 levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['EFO_0022032']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274785": {
+  "trait": "Delta and Notch-like epidermal growth factor-related receptor levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['EFO_0802458']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274786": {
+  "trait": "Protein S100-A12 levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0010925']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274787": {
+  "trait": "Fibroblast growth factor 19 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0010782']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274788": {
+  "trait": "Fibroblast growth factor 21 levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0010783']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274789": {
+  "trait": "Fibroblast growth factor 23 levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['EFO_0009381']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274790": {
+  "trait": "Fibroblast growth factor 5 levels",
+  "assembly": "GRCh37",
+  "n": "11789",
+  "efo": "['EFO_0010784']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274791": {
+  "trait": "Fms-related tyrosine kinase 3 ligand levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0010785']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274792": {
+  "trait": "Glial cell line-derived neurotrophic factor levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0021887']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274793": {
+  "trait": "Hepatocyte growth factor levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0006903']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274794": {
+  "trait": "Interferon gamma levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0008165']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274795": {
+  "trait": "Interleukin-10 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0020488']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274796": {
+  "trait": "Interleukin-10 receptor subunit alpha levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0021890']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274797": {
+  "trait": "Interleukin-10 receptor subunit beta levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0020489']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274798": {
+  "trait": "Interleukin-12 subunit beta levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['OBA_2050349']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274799": {
+  "trait": "Interleukin-13 levels",
+  "assembly": "GRCh37",
+  "n": "11792",
+  "efo": "['EFO_0802655']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274800": {
+  "trait": "Interleukin-15 receptor subunit alpha levels",
+  "assembly": "GRCh37",
+  "n": "11792",
+  "efo": "['EFO_0801716']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274801": {
+  "trait": "Interleukin-17A levels",
+  "assembly": "GRCh37",
+  "n": "11784",
+  "efo": "['EFO_0022026']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274802": {
+  "trait": "Interleukin-17C levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0802656']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274803": {
+  "trait": "Interleukin-18 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0004581']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274804": {
+  "trait": "Interleukin-18 receptor 1 levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0801721']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274805": {
+  "trait": "Interleukin-1-alpha levels",
+  "assembly": "GRCh37",
+  "n": "11788",
+  "efo": "['EFO_0009412']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274806": {
+  "trait": "Interleukin-2 levels",
+  "assembly": "GRCh37",
+  "n": "11789",
+  "efo": "['EFO_0801723']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274807": {
+  "trait": "Interleukin-20 levels",
+  "assembly": "GRCh37",
+  "n": "11784",
+  "efo": "['EFO_0020496']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274808": {
+  "trait": "Interleukin-20 receptor subunit alpha levels",
+  "assembly": "GRCh37",
+  "n": "11792",
+  "efo": "['EFO_0020497']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274809": {
+  "trait": "Interleukin-22 receptor subunit alpha-1 levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0020499']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274810": {
+  "trait": "Interleukin-24 levels",
+  "assembly": "GRCh37",
+  "n": "11785",
+  "efo": "['EFO_0020502']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274811": {
+  "trait": "Interleukin-2 receptor subunit beta levels",
+  "assembly": "GRCh37",
+  "n": "11792",
+  "efo": "['EFO_0802657']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274812": {
+  "trait": "Interleukin-33 levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['OBA_2050335']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274813": {
+  "trait": "Interleukin-4 levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0802661']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274814": {
+  "trait": "Interleukin-5 levels",
+  "assembly": "GRCh37",
+  "n": "11792",
+  "efo": "['EFO_0801729']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274815": {
+  "trait": "Interleukin-6 levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0004810']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274816": {
+  "trait": "Interleukin-7 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0802662']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274817": {
+  "trait": "Interleukin-8 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0004811']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274818": {
+  "trait": "Latency-associated peptide transforming growth factor beta 1 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0020780']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274819": {
+  "trait": "Leukemia inhibitory factor levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0801764']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274820": {
+  "trait": "Leukemia inhibitory factor receptor levels",
+  "assembly": "GRCh37",
+  "n": "11784",
+  "efo": "['EFO_0010788']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274821": {
+  "trait": "Monocyte chemoattractant protein-1 levels",
+  "assembly": "GRCh37",
+  "n": "14733",
+  "efo": "['EFO_0004749']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274822": {
+  "trait": "Monocyte chemoattractant protein 2 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010789']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274823": {
+  "trait": "Monocyte chemoattractant protein-3 levels",
+  "assembly": "GRCh37",
+  "n": "11783",
+  "efo": "['EFO_0008235']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274824": {
+  "trait": "Monocyte chemoattractant protein-4 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010790']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274825": {
+  "trait": "Macrophage inflammatory protein 1a levels",
+  "assembly": "GRCh37",
+  "n": "14743",
+  "efo": "['EFO_0008218']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274826": {
+  "trait": "Matrix metalloproteinase-1 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0010588']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274827": {
+  "trait": "Matrix metalloproteinase-10 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0010589']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274828": {
+  "trait": "Neurturin levels",
+  "assembly": "GRCh37",
+  "n": "11791",
+  "efo": "['OBA_2050334']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274829": {
+  "trait": "Neurotrophin-3 levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0010791']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274830": {
+  "trait": "Osteoprotegerin levels",
+  "assembly": "GRCh37",
+  "n": "14733",
+  "efo": "['EFO_0005918']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274831": {
+  "trait": "Oncostatin-M levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010792']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274832": {
+  "trait": "Programmed cell death 1 ligand 1 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0020654']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274833": {
+  "trait": "Stem cell factor levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0008291']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274834": {
+  "trait": "SIR2-like protein 2 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010928']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274835": {
+  "trait": "Signaling lymphocytic activation molecule levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0803076']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274836": {
+  "trait": "Sulfotransferase 1A1 levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0010797']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274837": {
+  "trait": "STAM binding protein levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010796']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274838": {
+  "trait": "Transforming growth factor-alpha levels",
+  "assembly": "GRCh37",
+  "n": "14733",
+  "efo": "['EFO_0010798']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274839": {
+  "trait": "Tumor necrosis factor levels",
+  "assembly": "GRCh37",
+  "n": "11785",
+  "efo": "['EFO_0010834']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274840": {
+  "trait": "TNF-beta levels",
+  "assembly": "GRCh37",
+  "n": "11792",
+  "efo": "['EFO_0020544']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274841": {
+  "trait": "Tumor necrosis factor receptor superfamily member 9 levels",
+  "assembly": "GRCh37",
+  "n": "11784",
+  "efo": "['EFO_0010802']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274842": {
+  "trait": "Tumor necrosis factor ligand superfamily member 14 levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0010613']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274843": {
+  "trait": "TNF-related apoptosis-inducing ligand levels",
+  "assembly": "GRCh37",
+  "n": "14735",
+  "efo": "['EFO_0008300']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274844": {
+  "trait": "TNF-related activation-induced cytokine levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010929']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274845": {
+  "trait": "Thymic stromal lymphopoietin levels",
+  "assembly": "GRCh37",
+  "n": "11793",
+  "efo": "['EFO_0020772']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274846": {
+  "trait": "Tumor necrosis factor ligand superfamily member 12 levels",
+  "assembly": "GRCh37",
+  "n": "14736",
+  "efo": "['EFO_0010801']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274847": {
+  "trait": "Urokinase-type plasminogen activator levels",
+  "assembly": "GRCh37",
+  "n": "14734",
+  "efo": "['EFO_0010803']",
+  "modified": "2025-01-04"
+ },
+ "GCST90274848": {
+  "trait": "Vascular endothelial growth factor A levels",
+  "assembly": "GRCh37",
+  "n": "14744",
+  "efo": "['EFO_0010804']",
+  "modified": "2025-01-04"
+ }
+}

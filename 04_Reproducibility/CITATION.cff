@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this reproduction package, please cite it as below and cite the associated manuscript."
+type: software
+title: "Reproduction code and audit artefacts for: Circulating CXCL9/10/11 and rheumatoid arthritis genetic liability: a power-bounded mediation analysis of general-population interstitial lung disease"
+abstract: >-
+  Python and R analysis scripts, deposited intermediate result tables, input SHA-256
+  fingerprints, run logs and Zenodo packaging metadata for the Respiratory Research
+  Original Research manuscript named in the title. The A1-A16 minimal reproduction chain,
+  the external absolute input paths with SHA-256 digests, the run order and the expected
+  outputs are documented in README_ZENODO.md. Third-party GWAS, eQTL, proteomic,
+  expression and LD-reference inputs are not redistributed here. No DOI, version or
+  repository persistent identifier existed in the local deposition at packaging time;
+  none is invented in this file.
+authors:
+  - family-names: Wang
+    given-names: Aodi
+    orcid: "https://orcid.org/0009-0009-7830-2010"
+    affiliation: "Department of Rheumatology and Immunology, The Second Affiliated Hospital of Jiaxing University, Jiaxing, China"
+  - family-names: Yu
+    given-names: Yue
+    orcid: "https://orcid.org/0009-0002-6375-5796"
+    affiliation: "Department of Tumor Research, Xiamen University, Xiamen, China"
+  - family-names: Yan
+    given-names: Tingting
+    orcid: "https://orcid.org/0000-0001-8819-5372"
+    affiliation: "Department of Rheumatology and Immunology, The Second Affiliated Hospital of Jiaxing University, Jiaxing, China"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/legalcode.txt"
+keywords:
+  - rheumatoid arthritis
+  - interstitial lung disease
+  - Mendelian randomization
+  - genetic mediation analysis
+  - CXCL10
+  - colocalization
+  - genetic triangulation
+  - reproducibility
+  - FAIR metadata
+# Local deposition date from MANIFEST_ZENODO.json (generated 2026-11-14, Asia/Shanghai; synced to 04_Reproducibility 2026-12-01).
+# Synced 2026-12-01: directory name updated from 04_Reproducibility to 04_Reproducibility.
+# Zenodo assigns the record publication date at publication; it is not prefilled here.
+date-released: 2026-11-14

@@ -1,0 +1,9 @@
+# Generated from the live environment on 2026-11-10.
+# Install with:  pip install -r requirements.txt
+# Python 3.14.7 was used for every analysis in this archive.
+
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.1
+Pillow==12.3.0

@@ -1,0 +1,37 @@
+# environment.yml - conda environment target for the 04_Reproducibility deposit.
+# All pinned versions below are taken verbatim from the local deposition:
+#   G:/Gutai 3/RR_Submission_20261117/RR_Submission_Package_ Revised_20261118/04_Reproducibility/requirements.txt
+#   G:/Gutai 3/RR_Submission_20261117/RR_Submission_Package_ Revised_20261118/04_Reproducibility/ENVIRONMENT.md
+#   G:/Gutai 3/RR_Submission_20261117/RR_Submission_Package_ Revised_20261118/04_Reproducibility/ENVIRONMENT_LOCK.md
+# This file declares the recorded runtime; it is not a claim that a conda solve was
+# executed or that every listed version is published on a given channel.
+name: rr_reproduction
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.14.7
+  - numpy=2.4.6
+  - pandas=3.0.5
+  - scipy=1.18.1
+  - matplotlib=3.11.1
+  - pillow=12.3.0
+  - pip
+  - pip:
+      # python-docx is genuinely imported by the deposited scripts
+      # RR_build_word_v1.py, RR_build_word_v1.py, RR_build_word_v1.py,
+      # _probe_wc.py, _verify_rr_docx.py, _verify_rr_docx.py
+      # (grep hit count 27 for "from docx import Document" / docx usage).
+      # It is absent from requirements.txt and no version is locked locally,
+      # therefore it is deliberately left unpinned here rather than invented.
+      - python-docx
+# External, non-conda components required by RUN_MINIMAL.md (documented, not
+# asserted installable via conda): R 4.6.1 with coloc 5.2.3, susieR 0.14.2,
+# data.table 1.18.6.1, MendelianRandomization 0.10.0, TwoSampleMR 0.7.12 and
+# MRPRESSO 1.0; PLINK v1.90b7.1 64-bit (18 Oct 2023) at
+# H:\bioinformatics\ldref_1000g\plink.exe; and the 1000 Genomes Phase 3 EUR
+# LD panel H:\bioinformatics\ldref_1000g\data_maf0.01_rs_ref.{bed,bim,fam}.
+# R packages are only needed for A13 item 4 and the colocalization recomputation.
+# REPRODUCIBILITY.md additionally mentions pyyaml and zstandard in a historical
+# environment table; a full scan of 129 .py files found zero imports of either,
+# so they are not added here.

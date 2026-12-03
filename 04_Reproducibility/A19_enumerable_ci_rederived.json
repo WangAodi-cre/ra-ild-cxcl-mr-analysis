@@ -1,0 +1,56 @@
+{
+ "method": "IVW on the deposited T0b enumerable variant sets; standard weights; CI = exp(beta +/- 1.96*se)",
+ "anchor_rows_reproduced": [
+  [
+   "r2<0.01",
+   "FG_ILD"
+  ],
+  [
+   "r2<0.1",
+   "FG_ILD"
+  ],
+  [
+   "r2<0.1",
+   "UKB_ILD"
+  ],
+  [
+   "r2<0.1",
+   "UKB_PF"
+  ],
+  [
+   "r2<0.2",
+   "FG_ILD"
+  ]
+ ],
+ "weighting": "standard",
+ "rows": {
+  "r2<0.01|UKB_ILD": {
+   "n": 35,
+   "OR": 1.2536,
+   "CI_lo": 1.121,
+   "CI_hi": 1.402,
+   "weighting": "standard"
+  },
+  "r2<0.01|UKB_PF": {
+   "n": 36,
+   "OR": 1.2418,
+   "CI_lo": 1.075,
+   "CI_hi": 1.434,
+   "weighting": "standard"
+  },
+  "r2<0.2|UKB_ILD": {
+   "n": 62,
+   "OR": 1.2931,
+   "CI_lo": 1.192,
+   "CI_hi": 1.403,
+   "weighting": "standard"
+  },
+  "r2<0.2|UKB_PF": {
+   "n": 66,
+   "OR": 1.3647,
+   "CI_lo": 1.229,
+   "CI_hi": 1.515,
+   "weighting": "standard"
+  }
+ }
+}
