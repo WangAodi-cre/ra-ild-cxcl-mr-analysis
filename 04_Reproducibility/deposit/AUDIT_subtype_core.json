@@ -1,0 +1,61 @@
+{
+  "generated_by": "AUDIT_subtype_core.py",
+  "instrument_set": "original --indep-pairwise run at r2<0.1 (n=60)",
+  "rows": [
+    {
+      "endpoint": "ILD composite",
+      "cases": 6356,
+      "OR": 1.379,
+      "ci": [
+        1.296,
+        1.468
+      ],
+      "p": 5.1e-24,
+      "Q_p": 0.0038
+    },
+    {
+      "endpoint": "IPF pure",
+      "cases": 2992,
+      "OR": 1.292,
+      "ci": [
+        1.18,
+        1.415
+      ],
+      "p": 3.3e-08,
+      "Q_p": 0.0003
+    },
+    {
+      "endpoint": "ILD with respiratory insufficiency",
+      "cases": 1162,
+      "OR": 1.224,
+      "ci": [
+        1.059,
+        1.415
+      ],
+      "p": 0.0062,
+      "Q_p": 0.145
+    },
+    {
+      "endpoint": "Hypersensitivity pneumonitis",
+      "cases": 584,
+      "OR": 0.893,
+      "ci": [
+        0.728,
+        1.096
+      ],
+      "p": 0.28,
+      "Q_p": 0.735
+    },
+    {
+      "endpoint": "Pneumonia",
+      "cases": 84364,
+      "OR": 1.054,
+      "ci": [
+        1.034,
+        1.075
+      ],
+      "p": 5.3e-08,
+      "Q_p": 0.0001
+    }
+  ]
+}

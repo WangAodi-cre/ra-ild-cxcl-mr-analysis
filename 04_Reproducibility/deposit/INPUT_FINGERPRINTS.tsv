@@ -1,0 +1,10 @@
+file	sha256	bytes	role	authorised_access_note
+finngen_R13_M13_RHEUMA.gz	842b735ddc899636ca3727ec967cedf3dcf88c53c9d323e6c991ebdbd3b9adb8	805236419	RA exposure	FinnGen R13 endpoint file; distributed through the FinnGen sandbox under approved application
+finngen_R13_ILD_ENDPOINTS.gz	97607986362618801bc01648aa343e6cdd7dcaa8a989c33fc24fca0fa5e1c9e4	803340366	ILD composite outcome	FinnGen R13 endpoint file; distributed through the FinnGen sandbox under approved application
+finngen_R13_IPF.gz	fc8494659a873126d210fdd956421acc8ec3ee104420df1a81bf51cea764e237	799847250	IPF outcome	FinnGen R13 endpoint file; distributed through the FinnGen sandbox under approved application
+finngen_R13_ILD_INSUFFICIENCY.gz	3a0dfbc6b222ee43be4b5cce2b838da1504bcd6e67214cdfc0bc83bea44a3874	790780415	ILD with respiratory insufficiency	FinnGen R13 endpoint file; distributed through the FinnGen sandbox under approved application
+finngen_R13_J10_HYPERSPNEUMONI.gz	29db3e9d32d293b3833bef95a11d5df81a662d7f3d53ec702391d3d15e24235f	782605646	hypersensitivity pneumonitis	FinnGen R13 endpoint file; distributed through the FinnGen sandbox under approved application
+finngen_R13_J10_PNEUMONIA.gz	a7f32cf65642af39d0975040c5bb7ef7045c51f19a5449842756ba02b717166d	809977522	pneumonia	FinnGen R13 endpoint file; distributed through the FinnGen sandbox under approved application
+data_maf0.01_rs_ref.bed	80d28e52e68770df73bccd1da87326efb414d417dddeca0aafecfaf7531eec09	1134428529	1000G EUR LD reference panel (PLINK bed)	1000 Genomes phase 3 European reference panel used for LD pruning and clumping
+data_maf0.01_rs_ref.bim	5b1b973cd8165f538cc49a0ec17f2f0fa765515bf47a66220a0f75f0b24457da	257012344	1000G EUR LD reference panel (PLINK bim)	1000 Genomes phase 3 European reference panel used for LD pruning and clumping
+data_maf0.01_rs_ref.fam	4496748bc8bbfc4426e8dba74556da287ac35e9987f1afec5f8b51d39ee34119	12550	1000G EUR LD reference panel (PLINK fam)	1000 Genomes phase 3 European reference panel used for LD pruning and clumping

@@ -1,0 +1,5 @@
+sheet,content,rows,deposited_as
+a,long-COVID Olink pathway partial AUC with 95% CI,85 pathways,ZENODO_AIFI_Score_protein_assoc.tsv; ZENODO_JH_Score_protein_assoc.tsv
+b,disease score versus protein association,15 core chemokines,ZENODO_AIFI_Score_protein_assoc.tsv; ZENODO_JH_Score_protein_assoc.tsv
+c,cross-cohort direction concordance,6 proteins,ZENODO_cross_cohort_direction.tsv
+d,secondary product table (per-cohort chemokine panel),3 chemokines x 2 cohorts,ZENODO_AIFI_Score_protein_assoc.tsv; ZENODO_JH_Score_protein_assoc.tsv

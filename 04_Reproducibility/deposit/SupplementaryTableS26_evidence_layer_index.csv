@@ -1,0 +1,12 @@
+evidence_layer,statistics_reported_in,displayed_in,inferential_status
+"Genetic positive limb (step-1 MR, 87 proteins)",Supplementary Tables S1 and S20,Fig. 2a,Positive limb; outside the mediation family
+Two-step mediation family (382 cells),"Supplementary Tables S2, S7, S8 and S21",Fig. 3; Supplementary Figure S1b,Primary inference family; Bonferroni alpha 1.31e-04
+Total-effect estimates and LD sensitivity,"Supplementary Tables S5, S16 and S17","Fig. 1a, 1b; Supplementary Figure S1a, S1c",Primary endpoints; cohort-separated UK Biobank estimates
+Colocalisation and regional signal accounting,"The deposited colocalisation and regional signal tables (MR_T6_coloc_summary.tsv, GWAS_T6_coloc_chr4_CXCL.tsv, GWAS_region_summary_by_outcome.tsv)","Fig. 4a, 4b, 4c",Neutral for mediation; assay-identity control positive
+Multivariable MR and conditional instrument strength,Supplementary Table S24,Fig. 4d,Sensitivity; same-release consistency check
+Blood and lung transcriptomics,"Supplementary Tables S9, S14 and S23",Supplementary Figure S1d,Exploratory; no FDR-surviving contrast
+Single-cell atlas and sample-level robustness,Supplementary Table S12,"Fig. 5; Supplementary Figure S2d, S2e",Hypothesis-generating; descriptive
+Cross-assay Olink consistency,Supplementary Table S13,"Supplementary Figure S2a, S2b, S2c",Exploratory; positive limb only
+FinnGen subtype ladders,Supplementary Tables S18 and S19,Fig. 1c,Decomposition; contrasts underpowered
+Published estimate comparison,Supplementary Table S25,Fig. 1c,"Directional context, not a meta-analysis"
+Layer-level synthesis and interpretation boundary,Supplementary Table S15,-,Synthesis table; no inferential weight

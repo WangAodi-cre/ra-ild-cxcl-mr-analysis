@@ -1,0 +1,6 @@
+endpoint,cases,OR,ci_low,ci_high,p,Q_p
+ILD composite,"6,356",1.379,1.296,1.468,5.1e-24,0.0038
+IPF pure,"2,992",1.292,1.180,1.415,3.3e-08,0.0003
+ILD with respiratory insufficiency,"1,162",1.224,1.059,1.415,6.2e-03,0.145
+Hypersensitivity pneumonitis,584,0.893,0.728,1.096,0.280,0.735
+Pneumonia,"84,364",1.054,1.034,1.075,5.3e-08,<1e-04

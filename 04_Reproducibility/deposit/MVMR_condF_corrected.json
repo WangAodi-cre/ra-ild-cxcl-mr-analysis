@@ -1,0 +1,19 @@
+{
+  "generated_by": "A21_mvmr_condF_sw.py",
+  "outcome": "FinnGen R13 ILD composite (6,356 cases)",
+  "n_variants": 37,
+  "k_exposures": 2,
+  "strength_threshold": 10,
+  "marginal_mean_z2": {
+    "RA_liability": 11.1151,
+    "ever_smoking": 25.5676
+  },
+  "conditional_mean_z2": {
+    "RA_liability": 11.1017,
+    "ever_smoking": 25.5367
+  },
+  "identity": "conditional = marginal x (1 - r2)",
+  "uncentered_correlation": 0.034808,
+  "adequate": true,
+  "note": "Conditional F statistics 11.10 (RA liability) and 25.54 (ever-smoking) exceed the threshold of 10; the attenuation relative to the marginal values is 0.063% on the OR scale."
+}

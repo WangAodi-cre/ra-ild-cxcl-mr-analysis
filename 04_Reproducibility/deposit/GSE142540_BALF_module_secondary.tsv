@@ -1,0 +1,6 @@
+module	log2diff_z	exact_perm_p	n_perm	p_recomputed_BH_q	p_rank
+chemokine_CXCL9_10_11	-0.288	0.594093	4368	1.0	1
+ifng_core	-0.387	0.355769	4368	1.0	1
+typeI_ifn	-0.838	0.071658	4368	1.0	1
+tcell_exhaustion	-0.0564	0.853938	4368	1.0	1
+inflam	0.4568	0.323489	4368	1.0	1

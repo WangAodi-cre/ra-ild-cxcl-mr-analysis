@@ -1,0 +1,222 @@
+{
+  "dataset": "GSE244596 (whole blood, 5 RA-ILD vs 5 RA-nonILD)",
+  "scale": "arithmetic mean of raw counts per group; rank and Welch tests on the untransformed scale",
+  "unit": "sample (n=5 vs n=5)",
+  "tests": {
+    "welch_t": "scipy.stats.ttest_ind(equal_var=False)",
+    "mann_whitney": "scipy.stats.mannwhitneyu(two-sided)"
+  },
+  "results": {
+    "CXCL9": {
+      "mean_counts_ra_ild": 10.0,
+      "mean_counts_ra_nonild": 8.4,
+      "welch_p": 0.7851836201098363,
+      "mann_whitney_p": 1.0,
+      "log2_ratio_of_means": 0.22677086184702225
+    },
+    "CXCL10": {
+      "mean_counts_ra_ild": 27.8,
+      "mean_counts_ra_nonild": 20.0,
+      "welch_p": 0.5554342733971593,
+      "mann_whitney_p": 0.8412698412698413,
+      "log2_ratio_of_means": 0.4556794837761897
+    },
+    "CXCL11": {
+      "mean_counts_ra_ild": 2.6,
+      "mean_counts_ra_nonild": 1.0,
+      "welch_p": 0.19141041627527466,
+      "mann_whitney_p": 0.19013693003444754,
+      "log2_ratio_of_means": 0.8479969065549501
+    },
+    "IFNG": {
+      "mean_counts_ra_ild": 8.4,
+      "mean_counts_ra_nonild": 9.6,
+      "welch_p": 0.7621281172082842,
+      "mann_whitney_p": 0.8330288937195214,
+      "log2_ratio_of_means": -0.17333160288556176
+    },
+    "GBP1": {
+      "mean_counts_ra_ild": 2165.4,
+      "mean_counts_ra_nonild": 2540.0,
+      "welch_p": 0.59833691696468,
+      "mann_whitney_p": 0.8412698412698413,
+      "log2_ratio_of_means": -0.2300967313657203
+    },
+    "IDO1": {
+      "mean_counts_ra_ild": 111.4,
+      "mean_counts_ra_nonild": 70.0,
+      "welch_p": 0.3004156760019862,
+      "mann_whitney_p": 0.42063492063492064,
+      "log2_ratio_of_means": 0.6627511058288817
+    },
+    "JAK2": {
+      "mean_counts_ra_ild": 722.0,
+      "mean_counts_ra_nonild": 957.8,
+      "welch_p": 0.04204393645770454,
+      "mann_whitney_p": 0.05555555555555555,
+      "log2_ratio_of_means": -0.4072342618106528
+    },
+    "STAT1": {
+      "mean_counts_ra_ild": 10021.4,
+      "mean_counts_ra_nonild": 10486.0,
+      "welch_p": 0.8459995290834602,
+      "mann_whitney_p": 0.8412698412698413,
+      "log2_ratio_of_means": -0.06537400452444272
+    },
+    "THBS2": {
+      "mean_counts_ra_ild": 1.0,
+      "mean_counts_ra_nonild": 0.8,
+      "welch_p": 0.7928399595365052,
+      "mann_whitney_p": 0.7364328441559214,
+      "log2_ratio_of_means": 0.15200309344505006
+    },
+    "TIMP1": {
+      "mean_counts_ra_ild": 2908.6,
+      "mean_counts_ra_nonild": 3026.2,
+      "welch_p": 0.8082406576975076,
+      "mann_whitney_p": 0.6904761904761905,
+      "log2_ratio_of_means": -0.05716316288377828
+    },
+    "POSTN": {
+      "mean_counts_ra_ild": 0.4,
+      "mean_counts_ra_nonild": 0.2,
+      "welch_p": 0.6707157257867625,
+      "mann_whitney_p": 1.0,
+      "log2_ratio_of_means": 0.22239242133644802
+    },
+    "CD19": {
+      "mean_counts_ra_ild": 948.4,
+      "mean_counts_ra_nonild": 531.8,
+      "welch_p": 0.17023907884638784,
+      "mann_whitney_p": 0.15079365079365079,
+      "log2_ratio_of_means": 0.8334219673581701
+    },
+    "SMAD3": {
+      "mean_counts_ra_ild": 1320.2,
+      "mean_counts_ra_nonild": 1310.8,
+      "welch_p": 0.9761515260827273,
+      "mann_whitney_p": 0.8412698412698413,
+      "log2_ratio_of_means": 0.010301094568734352
+    },
+    "SMAD7": {
+      "mean_counts_ra_ild": 324.6,
+      "mean_counts_ra_nonild": 264.8,
+      "welch_p": 0.2636989344639971,
+      "mann_whitney_p": 0.2222222222222222,
+      "log2_ratio_of_means": 0.29275959499007254
+    },
+    "TGIF1": {
+      "mean_counts_ra_ild": 341.6,
+      "mean_counts_ra_nonild": 404.4,
+      "welch_p": 0.19553826945696015,
+      "mann_whitney_p": 0.2222222222222222,
+      "log2_ratio_of_means": -0.24282093738289973
+    },
+    "CCL2": {
+      "mean_counts_ra_ild": 13.6,
+      "mean_counts_ra_nonild": 6.0,
+      "welch_p": 0.20341147427182138,
+      "mann_whitney_p": 0.24770587049186688,
+      "log2_ratio_of_means": 1.0605415419350508
+    },
+    "CCL3": {
+      "mean_counts_ra_ild": 23.0,
+      "mean_counts_ra_nonild": 26.0,
+      "welch_p": 0.7570017193407337,
+      "mann_whitney_p": 0.7532980334628383,
+      "log2_ratio_of_means": -0.16992500144231243
+    },
+    "CCL4": {
+      "mean_counts_ra_ild": 285.4,
+      "mean_counts_ra_nonild": 200.4,
+      "welch_p": 0.007173780104679367,
+      "mann_whitney_p": 0.007936507936507936,
+      "log2_ratio_of_means": 0.5079678092574715
+    },
+    "CCL5": {
+      "mean_counts_ra_ild": 14570.0,
+      "mean_counts_ra_nonild": 11891.8,
+      "welch_p": 0.2757107182993695,
+      "mann_whitney_p": 0.42063492063492064,
+      "log2_ratio_of_means": 0.2930114739538508
+    },
+    "CCL7": {
+      "mean_counts_ra_ild": 0.2,
+      "mean_counts_ra_nonild": 0.0,
+      "welch_p": 0.37390096630005887,
+      "mann_whitney_p": 0.4237107971667934,
+      "log2_ratio_of_means": 0.2630344058337938
+    },
+    "CCL8": {
+      "mean_counts_ra_ild": 0.8,
+      "mean_counts_ra_nonild": 0.6,
+      "welch_p": 0.7858323539578135,
+      "mann_whitney_p": 0.47848006035463064,
+      "log2_ratio_of_means": 0.16992500144231237
+    },
+    "CCL13": {
+      "mean_counts_ra_ild": 0.2,
+      "mean_counts_ra_nonild": 0.0,
+      "welch_p": 0.37390096630005887,
+      "mann_whitney_p": 0.4237107971667934,
+      "log2_ratio_of_means": 0.2630344058337938
+    },
+    "CCL17": {
+      "mean_counts_ra_ild": 0.4,
+      "mean_counts_ra_nonild": 0.2,
+      "welch_p": 0.6707157257867625,
+      "mann_whitney_p": 1.0,
+      "log2_ratio_of_means": 0.22239242133644802
+    },
+    "CCL20": {
+      "mean_counts_ra_ild": 1.0,
+      "mean_counts_ra_nonild": 0.8,
+      "welch_p": 0.7928399595365051,
+      "mann_whitney_p": 0.7364328441559214,
+      "log2_ratio_of_means": 0.15200309344505006
+    },
+    "CCL22": {
+      "mean_counts_ra_ild": 1.6,
+      "mean_counts_ra_nonild": 0.4,
+      "welch_p": 0.21972422554147034,
+      "mann_whitney_p": 0.3660525164449514,
+      "log2_ratio_of_means": 0.8930847960834882
+    },
+    "CXCL8": {
+      "mean_counts_ra_ild": 26.2,
+      "mean_counts_ra_nonild": 68.0,
+      "welch_p": 0.17297111591827455,
+      "mann_whitney_p": 0.0936926194932482,
+      "log2_ratio_of_means": -1.3429897104151922
+    },
+    "CXCL12": {
+      "mean_counts_ra_ild": 1.2,
+      "mean_counts_ra_nonild": 0.2,
+      "welch_p": 0.28507109952861737,
+      "mann_whitney_p": 0.440686016488678,
+      "log2_ratio_of_means": 0.8744691179161412
+    },
+    "CXCL13": {
+      "mean_counts_ra_ild": 2.4,
+      "mean_counts_ra_nonild": 0.6,
+      "welch_p": 0.4052656375770652,
+      "mann_whitney_p": 0.6513077793295895,
+      "log2_ratio_of_means": 1.0874628412503393
+    },
+    "CXCR3": {
+      "mean_counts_ra_ild": 720.0,
+      "mean_counts_ra_nonild": 835.2,
+      "welch_p": 0.6729493811007823,
+      "mann_whitney_p": 1.0,
+      "log2_ratio_of_means": -0.2138487839159528
+    },
+    "CCR5": {
+      "mean_counts_ra_ild": 435.4,
+      "mean_counts_ra_nonild": 482.8,
+      "welch_p": 0.7135651651047946,
+      "mann_whitney_p": 1.0,
+      "log2_ratio_of_means": -0.1487596676563178
+    }
+  },
+  "note": "This file is the deposition referenced as the raw-count validation summary. Because the scales differ, its log2 ratios are not numerically comparable with the CPM+log2 differences in GSE244596_permutation.json; only the permutation-scale file entered the inference."
+}

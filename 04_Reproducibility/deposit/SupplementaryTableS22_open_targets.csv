@@ -1,0 +1,6 @@
+gene,top_fibrotic_rank_score,top_RA_rank_score,fibrotic_RA_ratio,antibody_tractability
+CXCL10,28 - ILD (0.1035),1 - RA (0.1334),0.78,Advanced Clinical
+CXCL9,25 - ILD (0.0858),10 - RA (0.1017),0.84,GO cellular component high confidence and UniProt localisation medium confidence
+CXCL11,11 - ILD (0.0826),beyond rank 30 (score cut-off 0.0559),1.48 versus cut-off,GO cellular component high confidence and UniProt localisation medium confidence
+DSP,15 - IPF (0.4663),-,-,GO cellular component high confidence and UniProt localisation medium confidence
+MUC5B,1 - IPF (0.5389),19 - RA (0.1126),4.79,GO cellular component high confidence and UniProt localisation medium confidence

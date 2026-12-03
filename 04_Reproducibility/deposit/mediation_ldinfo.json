@@ -1,0 +1,8 @@
+{
+  "generated_by": "mr_mediation_reweight.py",
+  "proteins_with_at_least_two_usable_instruments": 71,
+  "proteins_passing_ld_check": 49,
+  "proteins_retained_after_dropping_high_ld_instruments": 22,
+  "criterion": "pairwise r2 < 0.01 within the cis instrument set",
+  "note": "The 22 proteins that failed the LD screen were retained in the mediation grid after their high-LD instruments were dropped, so the 382-cell family is not restricted to the 49 passing proteins."
+}

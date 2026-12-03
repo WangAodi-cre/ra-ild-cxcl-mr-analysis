@@ -1,0 +1,67 @@
+{
+  "generated_by": "A24_subtype_enumerable.py",
+  "endpoint_set": "FinnGen R13, enumerable --clump instrument set at r2<0.1 (n=53)",
+  "rows": [
+    {
+      "endpoint": "ILD composite",
+      "cases": 6356,
+      "controls": 493830,
+      "OR": 1.4052,
+      "ci": [
+        1.328,
+        1.487
+      ],
+      "p": 2.7e-32,
+      "Q_p": 5.2e-05
+    },
+    {
+      "endpoint": "IPF pure",
+      "cases": 2992,
+      "controls": 493830,
+      "OR": 1.3831,
+      "ci": [
+        1.274,
+        1.501
+      ],
+      "p": 1e-14,
+      "Q_p": 7.8e-09
+    },
+    {
+      "endpoint": "ILD with respiratory insufficiency",
+      "cases": 1162,
+      "controls": 493830,
+      "OR": 1.2456,
+      "ci": [
+        1.092,
+        1.421
+      ],
+      "p": 0.0011,
+      "Q_p": 0.0109
+    },
+    {
+      "endpoint": "Hypersensitivity pneumonitis",
+      "cases": 584,
+      "controls": 493978,
+      "OR": 0.8927,
+      "ci": [
+        0.742,
+        1.074
+      ],
+      "p": 0.229,
+      "Q_p": 0.373
+    },
+    {
+      "endpoint": "Pneumonia",
+      "cases": 84364,
+      "controls": 415822,
+      "OR": 1.0577,
+      "ci": [
+        1.04,
+        1.076
+      ],
+      "p": 2.2e-10,
+      "Q_p": 3e-07
+    }
+  ],
+  "note": "Endpoint-derived approximation of the composite-ILD p value is 4.6e-32; the value reported here (2.7e-32) is the value computed on the enumerated instrument set."
+}

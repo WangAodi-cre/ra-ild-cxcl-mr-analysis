@@ -1,0 +1,103 @@
+{
+  "generated_by": "AUDIT_fix_palindromic.py and A9_dense_or.py, consolidated by A14_consolidate.py",
+  "design": "Per-cell comparison of the enumerable --clump rebuild against the original --indep-pairwise run",
+  "cells": [
+    {
+      "threshold": "r2<0.01",
+      "outcome": "FinnGen ILD",
+      "original_run_n_range": [
+        32,
+        37
+      ],
+      "original_run_OR": 1.3679,
+      "enumerable_n": 36,
+      "enumerable_OR": 1.3931,
+      "shift_enumerable_minus_original": 0.0252
+    },
+    {
+      "threshold": "r2<0.01",
+      "outcome": "UK Biobank ILD",
+      "original_run_n_range": null,
+      "original_run_OR": 1.4289,
+      "enumerable_n": 35,
+      "enumerable_OR": 1.2536,
+      "shift_enumerable_minus_original": -0.1753
+    },
+    {
+      "threshold": "r2<0.01",
+      "outcome": "UK Biobank pulmonary fibrosis",
+      "original_run_n_range": null,
+      "original_run_OR": 1.3708,
+      "enumerable_n": 36,
+      "enumerable_OR": 1.2418,
+      "shift_enumerable_minus_original": -0.129
+    },
+    {
+      "threshold": "r2<0.1",
+      "outcome": "FinnGen ILD",
+      "original_run_n_range": [
+        54,
+        60
+      ],
+      "original_run_OR": 1.3792,
+      "enumerable_n": 53,
+      "enumerable_OR": 1.4052,
+      "shift_enumerable_minus_original": 0.026
+    },
+    {
+      "threshold": "r2<0.1",
+      "outcome": "UK Biobank ILD",
+      "original_run_n_range": null,
+      "original_run_OR": 1.3416,
+      "enumerable_n": 49,
+      "enumerable_OR": 1.2533,
+      "shift_enumerable_minus_original": -0.0883
+    },
+    {
+      "threshold": "r2<0.1",
+      "outcome": "UK Biobank pulmonary fibrosis",
+      "original_run_n_range": null,
+      "original_run_OR": 1.2721,
+      "enumerable_n": 52,
+      "enumerable_OR": 1.3094,
+      "shift_enumerable_minus_original": 0.0373
+    },
+    {
+      "threshold": "r2<0.2",
+      "outcome": "FinnGen ILD",
+      "original_run_n_range": [
+        71,
+        78
+      ],
+      "original_run_OR": 1.3771,
+      "enumerable_n": 67,
+      "enumerable_OR": 1.4148,
+      "shift_enumerable_minus_original": 0.0377
+    },
+    {
+      "threshold": "r2<0.2",
+      "outcome": "UK Biobank ILD",
+      "original_run_n_range": null,
+      "original_run_OR": 1.302,
+      "enumerable_n": 62,
+      "enumerable_OR": 1.2931,
+      "shift_enumerable_minus_original": -0.0089
+    },
+    {
+      "threshold": "r2<0.2",
+      "outcome": "UK Biobank pulmonary fibrosis",
+      "original_run_n_range": null,
+      "original_run_OR": 1.3047,
+      "enumerable_n": 66,
+      "enumerable_OR": 1.3647,
+      "shift_enumerable_minus_original": 0.06
+    }
+  ],
+  "dense_OR_shift": {
+    "r2<0.1": {
+      "min": -0.0883,
+      "max": 0.0373
+    }
+  },
+  "note": "The r2<0.1 block is the prespecified primary specification. Two endpoints move upward by 0.025-0.038 and UK Biobank ILD moves downward by 0.0883, so the pruning convention contributes uncertainty of the same order as the choice of density; the two runs are not described as agreeing within 0.03-0.04."
+}

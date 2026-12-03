@@ -1,0 +1,5 @@
+extract,rows,description,key_result
+a,24,"8 cell types x 3 CXCL ligands, sample-level pseudobulk",no q < 0.05
+b,8,"cell-type composition, per-subject fractions",minimum q = 0.063
+c,12x8,per-sample composition matrix,source data for extract b
+d,24,"ligand-positive fraction, RA-ILD minus control",minimum q = 0.364

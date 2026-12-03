@@ -1,0 +1,222 @@
+{
+  "dataset": "GSE244596 (whole blood, 5 RA-ILD vs 5 RA-nonILD)",
+  "scale": "per-sample CPM followed by log2(x+1) transformation",
+  "unit": "sample (n=5 vs n=5)",
+  "test": "exact two-sided permutation over all C(10,5)=252 sample-label allocations",
+  "multiplicity": "Benjamini-Hochberg across the 30-gene extended chemokine/IFN panel",
+  "focus_family": "the 15 prespecified focus genes carried in Supplementary Table S23",
+  "n_permutations": 252,
+  "results": {
+    "CXCL9": {
+      "log2_difference": 0.039024838397122896,
+      "exact_permutation_p": 0.8650793650793651,
+      "mean_ra_ild": 0.5488838634363807,
+      "mean_ra_nonild": 0.5098590250392578,
+      "bh_q_30": 1.0
+    },
+    "CXCL10": {
+      "log2_difference": 0.1382989043700098,
+      "exact_permutation_p": 0.746031746031746,
+      "mean_ra_ild": 1.1508842072676166,
+      "mean_ra_nonild": 1.0125853028976068,
+      "bh_q_30": 1.0
+    },
+    "CXCL11": {
+      "log2_difference": 0.11283994377496145,
+      "exact_permutation_p": 0.18253968253968253,
+      "mean_ra_ild": 0.1872138754498544,
+      "mean_ra_nonild": 0.07437393167489295,
+      "bh_q_30": 0.8333333333333333
+    },
+    "IFNG": {
+      "log2_difference": -0.028182240111217838,
+      "exact_permutation_p": 0.8968253968253969,
+      "mean_ra_ild": 0.5368237312436558,
+      "mean_ra_nonild": 0.5650059713548736,
+      "bh_q_30": 1.0
+    },
+    "GBP1": {
+      "log2_difference": -0.41115812812506825,
+      "exact_permutation_p": 0.6746031746031746,
+      "mean_ra_ild": 6.6036419860945825,
+      "mean_ra_nonild": 7.014800114219651,
+      "bh_q_30": 1.0
+    },
+    "IDO1": {
+      "log2_difference": 0.3604964477600894,
+      "exact_permutation_p": 0.626984126984127,
+      "mean_ra_ild": 2.494262998061244,
+      "mean_ra_nonild": 2.1337665503011545,
+      "bh_q_30": 1.0
+    },
+    "JAK2": {
+      "log2_difference": -0.39234167744300574,
+      "exact_permutation_p": 0.07142857142857142,
+      "mean_ra_ild": 5.31442612759952,
+      "mean_ra_nonild": 5.706767805042526,
+      "bh_q_30": 0.7142857142857143
+    },
+    "STAT1": {
+      "log2_difference": -0.15012818948461337,
+      "exact_permutation_p": 0.7301587301587301,
+      "mean_ra_ild": 8.943750282642776,
+      "mean_ra_nonild": 9.09387847212739,
+      "bh_q_30": 1.0
+    },
+    "THBS2": {
+      "log2_difference": 0.019935759009791817,
+      "exact_permutation_p": 0.7619047619047619,
+      "mean_ra_ild": 0.07805568556267398,
+      "mean_ra_nonild": 0.05811992655288216,
+      "bh_q_30": 1.0
+    },
+    "TIMP1": {
+      "log2_difference": -0.007372691961760047,
+      "exact_permutation_p": 0.9682539682539683,
+      "mean_ra_ild": 7.306826931692925,
+      "mean_ra_nonild": 7.314199623654685,
+      "bh_q_30": 1.0
+    },
+    "POSTN": {
+      "log2_difference": 0.014132403032295,
+      "exact_permutation_p": 1.0,
+      "mean_ra_ild": 0.02881276935481607,
+      "mean_ra_nonild": 0.01468036632252107,
+      "bh_q_30": 1.0
+    },
+    "CD19": {
+      "log2_difference": 0.9619887441144526,
+      "exact_permutation_p": 0.15873015873015872,
+      "mean_ra_ild": 5.533221131712982,
+      "mean_ra_nonild": 4.5712323875985295,
+      "bh_q_30": 0.8333333333333333
+    },
+    "SMAD3": {
+      "log2_difference": -0.08789383855735,
+      "exact_permutation_p": 0.9047619047619048,
+      "mean_ra_ild": 6.032034599434502,
+      "mean_ra_nonild": 6.119928437991852,
+      "bh_q_30": 1.0
+    },
+    "SMAD7": {
+      "log2_difference": 0.24603111518990461,
+      "exact_permutation_p": 0.3888888888888889,
+      "mean_ra_ild": 4.165571127868303,
+      "mean_ra_nonild": 3.919540012678399,
+      "bh_q_30": 1.0
+    },
+    "TGIF1": {
+      "log2_difference": -0.24786836335550877,
+      "exact_permutation_p": 0.2222222222222222,
+      "mean_ra_ild": 4.258759483866152,
+      "mean_ra_nonild": 4.506627847221661,
+      "bh_q_30": 0.8333333333333333
+    },
+    "CCL2": {
+      "log2_difference": 0.356454830032949,
+      "exact_permutation_p": 0.2619047619047619,
+      "mean_ra_ild": 0.7435120249473829,
+      "mean_ra_nonild": 0.3870571949144339,
+      "bh_q_30": 0.873015873015873
+    },
+    "CCL3": {
+      "log2_difference": -0.09221030212726711,
+      "exact_permutation_p": 0.746031746031746,
+      "mean_ra_ild": 1.104638343318133,
+      "mean_ra_nonild": 1.1968486454454001,
+      "bh_q_30": 1.0
+    },
+    "CCL4": {
+      "log2_difference": 0.504281193712524,
+      "exact_permutation_p": 0.007936507936507936,
+      "mean_ra_ild": 4.046236523435224,
+      "mean_ra_nonild": 3.5419553297227004,
+      "bh_q_30": 0.23809523809523808
+    },
+    "CCL5": {
+      "log2_difference": 0.37770670836616205,
+      "exact_permutation_p": 0.16666666666666666,
+      "mean_ra_ild": 9.622371415120423,
+      "mean_ra_nonild": 9.24466470675426,
+      "bh_q_30": 0.8333333333333333
+    },
+    "CCL7": {
+      "log2_difference": 0.014742958159823035,
+      "exact_permutation_p": 1.0,
+      "mean_ra_ild": 0.014742958159823035,
+      "mean_ra_nonild": 0.0,
+      "bh_q_30": 1.0
+    },
+    "CCL8": {
+      "log2_difference": 0.02001248587292654,
+      "exact_permutation_p": 0.6825396825396826,
+      "mean_ra_ild": 0.06123700093382323,
+      "mean_ra_nonild": 0.04122451506089669,
+      "bh_q_30": 1.0
+    },
+    "CCL13": {
+      "log2_difference": 0.014742958159823035,
+      "exact_permutation_p": 1.0,
+      "mean_ra_ild": 0.014742958159823035,
+      "mean_ra_nonild": 0.0,
+      "bh_q_30": 1.0
+    },
+    "CCL17": {
+      "log2_difference": 0.013888299647658099,
+      "exact_permutation_p": 1.0,
+      "mean_ra_ild": 0.02899662990222065,
+      "mean_ra_nonild": 0.01510833025456255,
+      "bh_q_30": 1.0
+    },
+    "CCL20": {
+      "log2_difference": 0.019854117986585693,
+      "exact_permutation_p": 0.7619047619047619,
+      "mean_ra_ild": 0.07805568556267398,
+      "mean_ra_nonild": 0.058201567576088284,
+      "bh_q_30": 1.0
+    },
+    "CCL22": {
+      "log2_difference": 0.09117046351267447,
+      "exact_permutation_p": 0.20634920634920634,
+      "mean_ra_ild": 0.12025676661012816,
+      "mean_ra_nonild": 0.029086303097453692,
+      "bh_q_30": 0.8333333333333333
+    },
+    "CXCL8": {
+      "log2_difference": -0.8735700763087253,
+      "exact_permutation_p": 0.05555555555555555,
+      "mean_ra_ild": 1.1777007881888657,
+      "mean_ra_nonild": 2.051270864497591,
+      "bh_q_30": 0.7142857142857143
+    },
+    "CXCL12": {
+      "log2_difference": 0.06970667607391537,
+      "exact_permutation_p": 0.4444444444444444,
+      "mean_ra_ild": 0.084112612848848,
+      "mean_ra_nonild": 0.014405936774932621,
+      "bh_q_30": 1.0
+    },
+    "CXCL13": {
+      "log2_difference": 0.10746598157019926,
+      "exact_permutation_p": 0.6428571428571429,
+      "mean_ra_ild": 0.15194889249628962,
+      "mean_ra_nonild": 0.04448291092609036,
+      "bh_q_30": 1.0
+    },
+    "CXCR3": {
+      "log2_difference": -0.018843406216642933,
+      "exact_permutation_p": 0.9682539682539683,
+      "mean_ra_ild": 5.246525194865777,
+      "mean_ra_nonild": 5.26536860108242,
+      "bh_q_30": 1.0
+    },
+    "CCR5": {
+      "log2_difference": -0.12168706608048119,
+      "exact_permutation_p": 0.7698412698412699,
+      "mean_ra_ild": 4.520485889715555,
+      "mean_ra_nonild": 4.6421729557960365,
+      "bh_q_30": 1.0
+    }
+  },
+  "note": "This file is the deposition referenced as the permutation-scale summary in the main text. Values agree with Supplementary Table S23 for the 15 focus genes."
+}

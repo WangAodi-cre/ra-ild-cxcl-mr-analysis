@@ -1,0 +1,6 @@
+dataset,independent_unit,included_n,prespecified_parameters,audit
+GCST90935581,"SV interval; source cohort 442,634","12,015 chr4 SV rows; 18/66 CXCL10 and 11/64 CXCL11 overlapping SVs at +/-100/+500 kb",windows +/-100/+500 kb; P 5e-8 and 1e-5,PASS
+GSE244596,subject,5 RA-ILD + 5 RA-nonILD,CPM log2(x+1); 15 prespecified genes; exact 252 splits; BH,PASS
+GSE199152,biopsy,3 RA-UIP + 20 IPF-UIP + 4 CTL,CPM log2(x+1); 15 genes; exact permutations; BH,PASS
+GSE142540,subject,5 RA-ILD + 5 DI-ILD + 6 IIM-ILD,"CPM log2(x+1); 5 modules; C(16,5)=4368; Spearman",PASS
+GCST90984755,GWAS subject; regional extract,"source n=32,618; 7,166 chr4 variants",chr4:75.5-76.3 Mb; full-file MD5 verified,PASS

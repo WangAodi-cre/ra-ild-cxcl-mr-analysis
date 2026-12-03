@@ -1,0 +1,9 @@
+feature,this_study,closest_published_study_ref6,other_published_estimates_refs5_6_44_57_58_59
+RA-to-ILD OR (95% CI),1.405 (1.328-1.487) FinnGen ILD and 1.253 (1.140-1.378) UK Biobank ILD on the enumerable primary set; 1.379 (1.296-1.468) on the original dense set; 1.625 (1.447-1.825) on the sparse set,1.155 (1.083-1.232),1.08-1.29 as point estimates with intervals given per study in the last row
+Instruments,53 and 49 enumerable; 60 original dense; 18 sparse,52,11-52
+RA exposure,"FinnGen R13 M13_RHEUMA, 16,775 cases and 308,847 controls (Finnish)","ebi-a-GCST002318, 14,361 cases and 42,923 controls (European)","mixed, predominantly European"
+ILD outcome,"FinnGen ILD_ENDPOINTS, which includes connective-tissue-disease ILD",FinnGen ILD with autoimmune codes excluded,mixed
+Mediation analysis,"yes, 382 cells",no,"two published elsewhere [48,49]"
+Colocalisation,"yes, nine pQTL-by-outcome and four control pairs",no,-
+Published RA-to-ILD estimates used in Figure 1c,1.08-1.29 as point estimates with intervals given in the other published estimates column,,"Kim 2024 [44] 1.08 (1.03-1.14, European, constrained maximum likelihood); Zhang [6] 1.155 (1.083-1.232) European RA GWAS with FinnGen ILD outcome; Zhao 2024 [57] 1.096 (1.023-1.174); Sun 2024 [58] 1.29 (1.18-1.41, East Asian); Peng 2026 [59] 1.272 (1.186-1.363); Leavy 2024 [5] RA to IPF not significant after sensitivity analysis"
+Published reverse-direction evidence,not analysed in the present study,-,"Leavy 2024 [5] IPF to seropositive RA OR 1.06 (1.04-1.08), RA to IPF not significant after sensitivity analysis; Kim 2024 [44] ILD to RA significant in Europeans (OR 1.12, 1.05-1.19) but null in East Asians (OR 1.02, 0.91-1.14)"

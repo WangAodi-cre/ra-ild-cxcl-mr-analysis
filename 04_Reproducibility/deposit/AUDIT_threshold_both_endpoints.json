@@ -1,0 +1,131 @@
+{
+  "generated_by": "AUDIT_threshold_both.py",
+  "convention": "first value = original --indep-pairwise run; second value = deposited enumerable --clump rebuild (n)",
+  "rows": [
+    {
+      "threshold": "r2<0.001",
+      "FG_ILD": {
+        "original_run": {
+          "n_range": [
+            16,
+            18
+          ],
+          "OR": 1.6249
+        }
+      },
+      "UKB_ILD": {
+        "original_run": {
+          "OR": 1.6494
+        }
+      },
+      "UKB_PF": {
+        "original_run": {
+          "OR": 1.6092
+        }
+      }
+    },
+    {
+      "threshold": "r2<0.01",
+      "FG_ILD": {
+        "original_run": {
+          "n_range": [
+            32,
+            37
+          ],
+          "OR": 1.3679
+        },
+        "enumerable": {
+          "n": 36,
+          "OR": 1.3931
+        }
+      },
+      "UKB_ILD": {
+        "original_run": {
+          "OR": 1.4289
+        },
+        "enumerable": {
+          "n": 35,
+          "OR": 1.2536
+        }
+      },
+      "UKB_PF": {
+        "original_run": {
+          "OR": 1.3708
+        },
+        "enumerable": {
+          "n": 36,
+          "OR": 1.2418
+        }
+      }
+    },
+    {
+      "threshold": "r2<0.1",
+      "FG_ILD": {
+        "original_run": {
+          "n_range": [
+            54,
+            60
+          ],
+          "OR": 1.3792
+        },
+        "enumerable": {
+          "n": 53,
+          "OR": 1.4052
+        }
+      },
+      "UKB_ILD": {
+        "original_run": {
+          "OR": 1.3416
+        },
+        "enumerable": {
+          "n": 49,
+          "OR": 1.2533
+        }
+      },
+      "UKB_PF": {
+        "original_run": {
+          "OR": 1.2721
+        },
+        "enumerable": {
+          "n": 52,
+          "OR": 1.3094
+        }
+      }
+    },
+    {
+      "threshold": "r2<0.2",
+      "FG_ILD": {
+        "original_run": {
+          "n_range": [
+            71,
+            78
+          ],
+          "OR": 1.3771
+        },
+        "enumerable": {
+          "n": 67,
+          "OR": 1.4148
+        }
+      },
+      "UKB_ILD": {
+        "original_run": {
+          "OR": 1.302
+        },
+        "enumerable": {
+          "n": 62,
+          "OR": 1.2931
+        }
+      },
+      "UKB_PF": {
+        "original_run": {
+          "OR": 1.3047
+        },
+        "enumerable": {
+          "n": 66,
+          "OR": 1.3647
+        }
+      }
+    }
+  ],
+  "note": "The four thresholds are not nested subsets; the sequence is a construction comparison, not a dose-response curve."
+}

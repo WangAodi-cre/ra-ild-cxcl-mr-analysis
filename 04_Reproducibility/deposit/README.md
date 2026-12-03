@@ -18,10 +18,39 @@ public summary statistics listed in the Data availability statement.
 | `TableS6_weight_sensitivity.csv` | cells that lose nominal significance after the weight correction | `A3_weighting_check.py`, `A15_fix_weight_label.py` |
 | `SupplementaryTableS7_mediation_uncertainty.csv` | delta-method versus exact second-order product variance | `A12_mde_verify.py` |
 | `SupplementaryTableS8_mde_stratified.csv` | MDE distribution by outcome | `A12_mde_verify.py` |
-| `SupplementaryTableS9_GSE244596_directional.csv` | three-gene CXCL family, exact permutation p and BH q | `S14_analyze_gse244596.py` |
+| `SupplementaryTableS9_GSE244596_directional.csv` | three-gene CXCL family, exact permutation p and BH q | `08_Analysis_Results/01_GSE244596_blood.py` |
 | `SupplementaryTableS10_Evalue.csv` | E-values for the two UK Biobank estimates | `A13_other_claims.py` |
-| `TableS5_primary_enumerable.csv` | the six primary estimates tabulated in Table 2 | `A2_rederive_primary.py` |
+| `SupplementaryTableS5_primary_enumerable.csv` | the six primary estimates tabulated in Table 2 | `A2_rederive_primary.py` |
 | `SupplementaryTableS19_subtype_enumerable.csv` | FinnGen subtype ladder on the enumerated instrument set | `A24_subtype_enumerable.py` |
 | `SupplementaryTableS4_number_index.csv` | index mapping every supplementary table to its deposited file | this deposit |
 
 Analysis code is licensed CC BY 4.0; the tables are released under the same terms.
+
+## Additional deposited tables
+
+The deposit also carries the machine-readable files named in the Supplementary
+Methods, Supplementary Tables and Supplementary Figure legends, so that every
+file name quoted in the submitted text resolves inside this release:
+
+| File | Content |
+|---|---|
+| `A23_ldaware_primary.json` | full-precision LD-aware primary estimates for the six enumerable specifications |
+| `A24_subtype_enumerable.json` | FinnGen subtype ladder on the enumerated instrument set, with the endpoint-approximation note |
+| `AUDIT_threshold_both_endpoints.json` | four-threshold odds ratios against all three endpoints, original run versus enumerated rebuild |
+| `AUDIT_dense_reproducibility.json` | per-cell dense-versus-original odds-ratio shifts at the three dense thresholds |
+| `AUDIT_subtype_core.json` | subtype ladder recomputed on the original 60-instrument run |
+| `AUDIT_winners_curse.json` | p-value threshold sweep, leave-strongest-out re-analysis and Qp diagnostics |
+| `MVMR_condF_corrected.json` | conditional F statistics for RA liability and ever-smoking, with marginal and conditional z-squared values |
+| `mediation_ldinfo.json` | per-protein instrument counts before and after the LD screen on the 71 proteins with two or more instruments |
+| `INPUT_FINGERPRINTS.tsv`, `INPUT_PROVENANCE.json` | SHA-256 fingerprints, byte sizes and roles of the deposited input and reference-panel files |
+| `DATASET_DOI_VERIFICATION.tsv` | resolver status, registry, licence and resource type for the two Zenodo datasets and the two code-archive identifiers |
+| `DOI_PMID_VERIFICATION.tsv` | one row per reference with Crossref and PubMed field-level comparison and a status code |
+| `GSE244596_permutation.json`, `GSE244596_validation.json` | exact-permutation results and raw-count rank/Welch results for GSE244596 |
+| `MR_T1`, `MR_T2`, `MR_T3`, `MR_T4`, `MR_T6` | recomputed step-1, step-2, mediation, tissue-eQTL and colocalisation result tables |
+| `GSE199152_target_exact_perm.tsv`, `GSE142540_BALF_module_secondary.tsv`, `GSE244596_target_genes_exact_perm.tsv`, `GSE244596_IFN_module_exact_perm.tsv` | gene-expression permutation results quoted in the Results and in Supplementary Table S23 |
+| `GWAS_T6_coloc_chr4_CXCL.tsv`, `GWAS_region_summary_by_outcome.tsv`, `Integration_evidence_matrix.tsv` | colocalisation and regional-summary tables behind Figure 4 and Supplementary Table S15 |
+| `SupplementaryTableS5`, `S10`, `S11`, `S12`, `S13`, `S14`, `S18`, `S19`, `S22`, `S23`, `S24`, `S25`, `S26` | tabular deposits behind the correspondingly numbered supplementary tables |
+| `ZENODO_7872791_AIFI_PASC_Olink_with_Score.csv`, `ZENODO_7872791_JH_PASC_Olink_with_Score.csv`, `ZENODO_AIFI_Score_protein_assoc.tsv`, `ZENODO_JH_Score_protein_assoc.tsv`, `ZENODO_cross_cohort_direction.tsv` | derived views of the two CC BY 4.0 long-COVID Olink deposits cited as references 30 and 32 |
+| `SHA256SUMS_DEPOSIT.txt` | SHA-256 checksum of every file in this directory |
+
+Analysis code and all tables are licensed CC BY 4.0.

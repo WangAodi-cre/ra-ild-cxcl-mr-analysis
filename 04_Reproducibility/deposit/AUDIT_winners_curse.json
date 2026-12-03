@@ -1,0 +1,80 @@
+{
+  "generated_by": "AUDIT_winners_curse.py",
+  "design": "RA exposure p-value threshold sweep and leave-the-strongest-out resampling, FinnGen R13 ILD composite endpoint",
+  "threshold_sweep": [
+    {
+      "p_threshold": "p<1e-8",
+      "n_variants": 1296,
+      "OR": 1.4123,
+      "ci": [
+        1.3981,
+        1.4267
+      ],
+      "Q_p": 1.1e-27
+    },
+    {
+      "p_threshold": "p<1e-20",
+      "n_variants": 289,
+      "OR": 1.3498,
+      "ci": [
+        1.3312,
+        1.3686
+      ],
+      "Q_p": 1.0
+    },
+    {
+      "p_threshold": "p<1e-40",
+      "n_variants": 176,
+      "OR": 1.3371,
+      "ci": [
+        1.3157,
+        1.3589
+      ],
+      "Q_p": 1.0
+    },
+    {
+      "p_threshold": "p<1e-80",
+      "n_variants": 3,
+      "OR": 1.3329,
+      "ci": [
+        1.2263,
+        1.4489
+      ],
+      "Q_p": null
+    }
+  ],
+  "leave_strongest_out": [
+    {
+      "removed": "strongest single Wald ratio",
+      "n_remaining": 17,
+      "OR": 1.5682,
+      "Q_p": 0.512
+    },
+    {
+      "removed": "strongest two",
+      "n_remaining": 16,
+      "OR": 1.5405,
+      "Q_p": 0.557
+    },
+    {
+      "removed": "strongest three",
+      "n_remaining": 15,
+      "OR": 1.5075,
+      "Q_p": 0.614
+    }
+  ],
+  "summary_key_numbers": {
+    "1.412": "n=1296",
+    "1.388": "n=652",
+    "1.350": "n=289",
+    "1.337": "n=176",
+    "1.333": "n=3",
+    "1.625": "n=18",
+    "1.568": "n=17",
+    "1.540": "n=16",
+    "1.508": "n=15",
+    "1.379 (1.296-1.468)": "n=60",
+    "1.623 (1.441-1.828)": "n=17"
+  },
+  "conclusion": "Instrument removal reduces the sparse estimate by roughly 3-7% per variant removed, the opposite of what a pure winner's curse would predict."
+}
