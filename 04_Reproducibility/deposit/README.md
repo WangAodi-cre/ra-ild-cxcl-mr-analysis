@@ -17,7 +17,7 @@ public summary statistics listed in the Data availability statement.
 | `TableS3_mediation_mde_top30.md` | the 30 cells with the largest mediation SE | `A12_mde_verify.py` |
 | `TableS6_weight_sensitivity.csv` | cells that lose nominal significance after the weight correction | `A3_weighting_check.py`, `A15_fix_weight_label.py` |
 | `SupplementaryTableS7_mediation_uncertainty.csv` | delta-method versus exact second-order product variance | `A12_mde_verify.py` |
-| `SupplementaryTableS8_mde_stratified.csv` | MDE distribution by outcome | `A12_mde_verify.py` |
+| `SupplementaryTableS8_mde_stratified.csv` | MDE distribution by outcome; median and quartiles use linear interpolation (numpy default, R type 7) recomputed from `SupplementaryTableS2_mediation_mde_percell.json` | `A12_mde_verify.py`, recomputed for this release |
 | `SupplementaryTableS9_GSE244596_directional.csv` | three-gene CXCL family, exact permutation p and BH q | `08_Analysis_Results/01_GSE244596_blood.py` |
 | `SupplementaryTableS10_Evalue.csv` | E-values for the two UK Biobank estimates | `A13_other_claims.py` |
 | `SupplementaryTableS5_primary_enumerable.csv` | the six primary estimates tabulated in Table 2 | `A2_rederive_primary.py` |
