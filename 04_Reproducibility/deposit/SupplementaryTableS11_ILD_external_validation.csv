@@ -1,2 +1,9 @@
-validation_set,direction_reproduced,mediation_resolution_added
-Independent ILD set,Yes (direction),No
+Analysis,Cohort / accession,"Effect (OR, 95% CI)",P value,Interpretation
+Reverse CXCL10→RA (primary),FinnGen R13 RA,1.111 (beta = +0.105),q = 0.0015,Primary reverse-direction signal
+Reverse CXCL10→RA (independent),Sakaue 2021 GCST90018910,1.120 (1.035-1.211),0.00478,Independent replication
+Forward CXCL9→ILD (primary),FinnGen R13 ILD,0.808 (0.658-0.992),0.0415,Protective in primary cohort
+Forward CXCL9→IPF (independent),Chin 2026 GCST90984755,1.359 (1.010-1.829),0.0426,Direction reversed; not replicated
+Forward CXCL9→IPF (independent),Allen 2022 GCST90133317,1.349 (0.970-1.877),0.0754,Direction reversed; not significant
+Forward CXCL9→IPF (overlapping),GBMI GCST90399720,1.002 (0.796-1.262),0.985,Includes FinnGen and UK Biobank
+Forward CXCL9 meta (independent),Chin + Allen + GBMI fixed effect,1.173 (1.000-1.375),0.0501,Direction reversed at meta level
+Forward CXCL10/CXCL11 (independent),Three independent IPF cohorts,No significant effect,>0.05,Negative arm consistent across cohorts
