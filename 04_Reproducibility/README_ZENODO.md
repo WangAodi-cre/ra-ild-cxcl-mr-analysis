@@ -2,9 +2,9 @@
 
 ## 0. Summary
 
-This is the Zenodo-ready reproduction package for the Respiratory Research Original Research manuscript **"Circulating CXCL9/10/11 and rheumatoid arthritis genetic liability: a power-bounded mediation analysis of general-population interstitial lung disease"** (title verbatim from `01_Manuscript/RR_MANUSCRIPT_v2.docx` L12). The deposit is classified as **software** (`upload_type: "software"` in `.zenodo.json`): it contains the analysis scripts, the deposited intermediate result tables, figure previews, run logs, the input SHA-256 fingerprint tables, and the Zenodo packaging metadata. It does **not** redistribute any third-party input data.
+This is the Zenodo-ready reproduction package for the Respiratory Research Original Research manuscript **"Rheumatoid arthritis genetic liability and circulating CXCL9/10/11 in interstitial lung disease and pulmonary fibrosis: a two-step Mendelian randomisation, bidirectional chemokine and detectability study"** (title verbatim from `01_Manuscript/RR_MANUSCRIPT_v2.docx` L12). The deposit is classified as **software** (`upload_type: "software"` in `.zenodo.json`): it contains the analysis scripts, the deposited intermediate result tables, figure previews, run logs, the input SHA-256 fingerprint tables, and the Zenodo packaging metadata. It does **not** redistribute any third-party input data.
 
-Package root: `G:/Gutai 3/RR_Submission_20261117/RR_Submission_Package_ Revised_20261118/04_Reproducibility/`. Preparation date: 2026-11-14 (local deposition date, `MANIFEST.md` at the submission-package root). Authors: Aodi Wang (ORCID 0009-0009-7830-2010), Yue Yu (0009-0002-6375-5796), Tingting Yan (0000-0001-8819-5372), verbatim from `RR_MANUSCRIPT_v2.docx` L22 and L27.
+Package root: `<local-input-path>ssion_20261117/RR_Submission_Package_ Revised_20261118/04_Reproducibility/`. Preparation date: 2026-11-14 (local deposition date, `MANIFEST.md` at the submission-package root). Authors: Aodi Wang (ORCID 0009-0009-7830-2010), Yue Yu (0009-0002-6375-5796), Tingting Yan (0000-0001-8819-5372), verbatim from `RR_MANUSCRIPT_v2.docx` L22 and L27.
 
 Authoritative local documents that this README is consistent with (none was modified): `RUN_MINIMAL.md`, `REPRODUCIBILITY.md`, `DIRECTORY_NOTE.md`, `ENVIRONMENT.md`, `ENVIRONMENT_LOCK.md`, `requirements.txt`, `INPUT_FINGERPRINTS.tsv`, `GTEX_V11_EGENES_FILE_MANIFEST.tsv`, `SCALLOP_PANEL_FILE_MANIFEST.tsv`, and at package root `MANIFEST.md`, `RR.txt`, `01_Manuscript/RR_MANUSCRIPT_v2.docx`, `05_Literature_And_Audit/audit/INPUT_PROVENANCE.json`.
 
@@ -109,7 +109,7 @@ Determinism and runtime (`RUN_MINIMAL.md` L57–L66, verbatim):
 | `E:\DATA\FinnGen_R13\GWAS\finngen_R13_I9_CHD.gz` | 810365573 | `780fe917bdeca2e0f502217159700d509327fee3ae12a34945d8e13d595c4b53` | input file used by the analysis · FinnGen R13 sandbox · finngen_R13_I9_CHD.gz · access-controlled: requires approved application (digest of the local copy actually used) |
 | `G:\Gutai 3\coloc_work\gwas_catalog\GCST90018863.h.tsv.gz` | 606366411 | `2f6621074877ebceb7783d6a1884d69e29bcda75b459dc3fcd8699af4bc090aa` | UK Biobank ILD outcome GWAS (independent cohort) · GWAS Catalog · GCST90018863 · open |
 | `G:\Gutai 3\coloc_work\gwas_catalog\GCST90018908.h.tsv.gz` | 649578653 | `af59a3f25ff67e093e9812908ab746a339905bd8dccbbec06b2dada03e6ebc6d` | UK Biobank pulmonary fibrosis outcome GWAS · GWAS Catalog · GCST90018908 · open |
-| `H:\bioinformatics\SMR\SMR\30.SMR\1000G.EUR.hg38\1000G_EUR_Phase3_hg38_nodup.bim` | 2041310255 | `6e5b06de3361e9ff0494464b17aba50836d62f630f1be2315be71de2355aec82` | input file used by the analysis · local analysis input · 1000G_EUR_Phase3_hg38_nodup.bim · local analysis input; digest of the copy used |
+| `<ld-reference-basename>.bim` | 2041310255 | `6e5b06de3361e9ff0494464b17aba50836d62f630f1be2315be71de2355aec82` | input file used by the analysis · local analysis input · 1000G_EUR_Phase3_hg38_nodup.bim · local analysis input; digest of the copy used |
 | `G:\Gutai 3\coloc_work\egtl_sig_all.tsv` | 466299 | `26300078e55fc50d736b61a092b06854a32b841da6c5e24b5e0d79863e20766c` | input file used by the analysis · local analysis input · egtl_sig_all.tsv · local analysis input; digest of the copy used |
 | `G:\Gutai 3\coloc_work\inflam_outcome_lookup.tsv` | 10730110 | `4acdb1e2d0e56c6def68d226c2ad388af07797ccb5b642695075b643d4f1552a` | input file used by the analysis · local analysis input · inflam_outcome_lookup.tsv · local analysis input; digest of the copy used |
 | `G:\Gutai 3\coloc_work\mrtools\RHEUMA_gws.tsv` | 125131 | `5f74065d9c576f4023b0e360abce850b55c2d2972e266e46489e6df65880c9f3` | input file used by the analysis · local analysis input · RHEUMA_gws.tsv · local analysis input; digest of the copy used |
@@ -129,21 +129,21 @@ Determinism and runtime (`RUN_MINIMAL.md` L57–L66, verbatim):
 
 Per-file digests: `GTEX_V11_EGENES_FILE_MANIFEST.tsv` contains 12 `*.v11.eGenes.txt.gz` rows with `filename / bytes / sha256`; `SCALLOP_PANEL_FILE_MANIFEST.tsv` contains 174 rows (87 proteins × `__gws.tsv` / `__ra.tsv`, GWAS Catalog accessions `GCST90274758..GCST90274844`). The GTEx combined digest is defined in `INPUT_FINGERPRINTS.tsv` as "SHA-256 over sorted (filename + per-file SHA-256) concatenation"; the SCALLOP combined digest is the matching aggregate over the 174 files. The GEO `GSE244596_gene-name.txt.gz` file is physically present at `RR_Submission_20261117/RR_Submission_Package/03_Supplementary/geo/GSE244596_gene-name.txt.gz` (492,864 bytes, SHA-256 `593b2e7af7dd8401ddb62628efc0de3892fdaf4cb05ff9c0060f9ba13bc29cb6`), i.e. outside `04_Reproducibility/` and therefore outside this deposit.
 
-Access routes (nature-data 7-route classification): FinnGen R13 = controlled access, application required (`https://r13.finngen.fi/`); GWAS Catalog `GCST90018863` / `GCST90018908` = open public source; GTEx v11 = open public resource (`https://gtexportal.org/`); UKB-PPP = controlled third-party (`https://www.synapse.org/`, Synapse accession supplied from the approved data application); SCALLOP = reused public source; GEO `GSE244596` = open public source (`https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244596`); 1000 Genomes Phase 3 EUR = open reference panel; the local `coloc_work` derived tables = working-data base retained outside this package (`RR.txt` L21). `RR.txt` L21 states verbatim that the original GWAS and LD reference panel are external read-only inputs and that `G:\Gutai 3` working-data directories are retained outside the package.
+Access routes (nature-data 7-route classification): FinnGen R13 = controlled access, application required (`http<local-input-path>source; GTEx v11 = open public resource (`http<local-input-path><local-input-path>synapse.org/`, Synapse accession supplied from the approved data application); SCALLOP = reused public source; GEO `GSE244596` = open public source (`http<local-input-path>s Phase 3 EUR = open reference panel; the local `coloc_work` derived tables = working-data base retained outside this package (`RR.txt` L21). `RR.txt` L21 states verbatim that the original GWAS and LD reference panel are external read-only inputs and that `G:\Gutai 3` working-data directories are retained outside the package.
 
 ## 4. Run order and commands
 
 ### 4.1 Prerequisites (`RUN_MINIMAL.md` L8–L12, verbatim)
 
-- Python 3.14.7（F:\\python\\python.exe）+ numpy / pandas / scipy / matplotlib / Pillow（版本见 ENVIRONMENT_LOCK.md）
+- Python 3.14.7（<python-executable>）+ numpy / pandas / scipy / matplotlib / Pillow（版本见 ENVIRONMENT_LOCK.md）
 - R 4.6.1 + coloc / susieR / data.table / MendelianRandomization / TwoSampleMR / MRPRESSO（仅 A13 第 4 项与共定位复算需要；sessionInfo 获取方法见 ENVIRONMENT_LOCK.md）
-- PLINK v1.90b7.1（H:\\bioinformatics\\ldref_1000g\\plink.exe）与 1000G EUR Phase3 LD 参考面板
-- 原始 GWAS：FinnGen R13（E:\\DATA\\FinnGen_R13\\GWAS\\）、GWAS Catalog GCST90018863 / GCST90018908、SCALLOP 87 蛋白本地工作集（coloc_work\\inflam_scan）、UKB-PPP 5 个 CXCL cis-pQTL（coloc_work\\ukbppp）
-- GTEx v11 eGenes 12 组织文件（build_egtl.py 输入）
+- PLINK v1.90b7.1（<local-input-path>s\\ldref_1000g\\plink.exe）与 1000G EUR Phase3 LD 参考面板
+- 原始 GWAS：FinnGen R13（<local-input-path>\\FinnGen_R13\\GWAS\\）、GWAS Catalog GCST90018863 / GCST90018908、SCALLOP 87 蛋白本地工作集（coloc_work\\inflam_scan）、UKB-PPP 5 个 CXCL cis-pQTL（coloc_work\\ukbppp）
+- GTEx v11 lung eQTL summary files (build_egtl.py input)
 
 ### 4.2 Phase A chain
 
-Execute the 15 steps of §2 in the listed order with the locked Python interpreter `F:\python\python.exe`. A7 requires PLINK `H:\bioinformatics\ldref_1000g\plink.exe` and the 1000G EUR Phase 3 LD panel; A13 item 4 and the colocalization recomputation require the R packages listed in §6. Do not read deposited intermediate tables when re-deriving from raw data (the phase A chain is specified in `RUN_MINIMAL.md` as rebuilding from the original GWAS inputs).
+Execute the 15 steps of §2 in the listed order with the locked Python interpreter `<python-executable>`. A7 requires PLINK `<plink-executable>` and the 1000G EUR Phase 3 LD panel; A13 item 4 and the colocalization recomputation require the R packages listed in §6. Do not read deposited intermediate tables when re-deriving from raw data (the phase A chain is specified in `RUN_MINIMAL.md` as rebuilding from the original GWAS inputs).
 
 ### 4.3 One-command re-run (`REPRODUCIBILITY.md` §4, L259–L276, verbatim)
 
@@ -151,7 +151,7 @@ Execute the 15 steps of §2 in the listed order with the locked Python interpret
 
 ```powershell
 cd 'G:\Gutai 3\coloc_work'
-$py = 'F:\python\python.exe'
+$py = '<python-executable>'
 $null = & $py AUDIT_primary_rederive.py       | Tee-Object -File AUDIT_run_primary.log
 $null = & $py AUDIT_step1_rederive.py         | Tee-Object -File AUDIT_run_step1.log
 $null = & $py mr_step1_robust.py              | Tee-Object -File AUDIT_run_step1_robust.log
@@ -226,7 +226,7 @@ Pillow==12.3.0
 
 | 组件 | 版本 | 路径 |
 |---|---|---|
-| Python | **3.14.7** | `F:\python\python.exe` |
+| Python | **3.14.7** | `<python-executable>` |
 | NumPy | **2.4.6** | — |
 | pandas | **3.0.5** | — |
 | SciPy | **1.18.1** | — |
@@ -237,7 +237,7 @@ Pillow==12.3.0
 
 | 工具 | 版本 | 路径 |
 |---|---|---|
-| PLINK | **v1.90b7.1 64-bit (18 Oct 2023)** | `H:\bioinformatics\ldref_1000g\plink.exe` |
+| PLINK | **v1.90b7.1 64-bit (18 Oct 2023)** | `<plink-executable>` |
 | Rscript | **R 4.6.1** | `C:\Program Files\R\R-4.6.1\bin\Rscript.exe` |
 
 ## 3. R 包
@@ -256,7 +256,7 @@ Pillow==12.3.0
 | 项 | 值 |
 |---|---|
 | 面板 | 1000 Genomes Phase 3, EUR |
-| 文件 | `H:\bioinformatics\ldref_1000g\data_maf0.01_rs_ref.{bed,bim,fam}` |
+| 文件 | `<ld-reference-basename>.{bed,bim,fam}` |
 | 变异数（bim） | 由 `.bim` 直接计数 |
 | MAF 过滤 | 0.01（文件名标明） |
 
@@ -291,15 +291,15 @@ These nine identifiers are submission-system administrative fields. `06_Submissi
 
 ## 9. Access and licence
 
-Zenodo access right: **open**. Licence: **CC-BY-4.0**; `LICENSE` is the verbatim `Attribution 4.0 International` legalcode fetched from `https://creativecommons.org/licenses/by/4.0/legalcode.txt` (status 200, 18,657 bytes). The licence covers the code, documentation, logs, intermediate result tables and metadata authored by the depositors. **"Do not apply an open licence to third-party or participant data unless the authors hold the right to do so."** FinnGen R13, UKB-PPP and any controlled-access input are not redistributed and are not covered by CC-BY-4.0; obtain them through their own application routes. No embargo is asserted.
+Zenodo access right: **open**. Licence: **CC-BY-4.0**; `LICENSE` is the verbatim `Attribution 4.0 International` legalcode fetched from `http<local-input-path>s.org/licenses/by/4.0/legalcode.txt` (status 200, 18,657 bytes). The licence covers the code, documentation, logs, intermediate result tables and metadata authored by the depositors. **"Do not apply an open licence to third-party or participant data unless the authors hold the right to do so."** FinnGen R13, UKB-PPP and any controlled-access input are not redistributed and are not covered by CC-BY-4.0; obtain them through their own application routes. No embargo is asserted.
 
 ## 10. Citation
 
 DataCite-style dataset/software citation pattern (identifier is deliberately not prefilled because Zenodo mints the DOI at publication):
 
-> Wang, Aodi; Yu, Yue; Yan, Tingting (2026): Reproduction code and audit artefacts for: Circulating CXCL9/10/11 and rheumatoid arthritis genetic liability: a power-bounded mediation analysis of general-population interstitial lung disease. Zenodo. [DOI assigned by Zenodo at publication].
+> Wang, Aodi; Yu, Yue; Yu, Xinyan; Yan, Tingting (2026): Reproduction code and audit artefacts for: Rheumatoid arthritis genetic liability and circulating CXCL9/10/11 in interstitial lung disease and pulmonary fibrosis: a two-step Mendelian randomisation, bidirectional chemokine and detectability study. Zenodo. GitHub release v1.2.4 (6 December 2026); DOI assigned by Zenodo at publication.
 
-`CITATION.cff` supplies the machine-readable equivalent with the three ORCIDs; it contains no invented DOI, version or repository identifier. Related identifiers in `.zenodo.json` are only real, locally verified DOIs / URLs / accessions: 10.1038/s41586-022-05473-8, 10.1038/s41586-018-0579-z, 10.1038/s41588-021-00931-x, 10.1038/s41590-023-01588-w, 10.1038/s41586-023-06592-6, 10.1126/science.aaz1776, 10.1038/nature15393, 10.1093/nar/gks1193, 10.1093/nar/gkac1010, 10.1186/s13742-015-0047-8, 10.1371/journal.pgen.1004383, `https://r13.finngen.fi/`, `https://gtexportal.org/`, `https://www.synapse.org/`, `https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244596`, plus `GCST90018863`, `GCST90018908`, `GCST90274758..GCST90274844` and `GSE244596` in `references`. No `10.5281` DOI, manuscript DOI or code-repository DOI exists anywhere in the local deposition; none is invented.
+`CITATION.cff` supplies the machine-readable equivalent with the three ORCIDs; it contains no invented DOI, version or repository identifier. Related identifiers in `.zenodo.json` are only real, locally verified DOIs / URLs / accessions: 10.1038/s41586-022-05473-8, 10.1038/s41586-018-0579-z, 10.1038/s41588-021-00931-x, 10.1038/s41590-023-01588-w, 10.1038/s41586-023-06592-6, 10.1126/science.aaz1776, 10.1038/nature15393, 10.1093/nar/gks1193, 10.1093/nar/gkac1010, 10.1186/s13742-015-0047-8, 10.1371/journal.pgen.1004383, `http<local-input-path><local-input-path><local-input-path>synapse.org/`, `http<local-input-path>s `GCST90018863`, `GCST90018908`, `GCST90274758..GCST90274844` and `GSE244596` in `references`. No `10.5281` DOI, manuscript DOI or code-repository DOI exists anywhere in the local deposition; none is invented.
 
 ## 11. Version, checksums and self-reference exclusion
 
@@ -334,4 +334,4 @@ The unique machine-readable inventory of the submitted reproduction package and 
 
 ## Synchronisation note (2026-12-01)
 
-This document has been synchronised with the current submission-package directory structure. The legacy directory `04_Reproducibility` is now `04_Reproducibility`, and document references have been updated from `RR_MANUSCRIPT_v2.docx` to `RR_MANUSCRIPT_v2.docx`, `RR.txt` to `RR.txt`, `ZENODO_UPLOAD_READY.md` to `ZENODO_UPLOAD_READY.md`, and `RR_ALL_TABLES_ThreeLine.docx` to `RR_ALL_TABLES_ThreeLine.docx`. References to legacy subdirectories (`rr_figures/`, `_r43_final_build_chain/`, `A7_dense/`, `A23_ldaware/`, `repair_logs/`, `03_tables/`, `04_supplementary/`, `05_methods_repro/`, `00_Manuscript/`, `05_Literature_And_Audit/`, `06_Submission_Fields/`) that are not present in the current submission package are retained for provenance; the actually deposited analysis files are the 79 files under `04_Reproducibility/` and the 13 files under `08_Analysis_Results/`. The current package root is `I:/Gutai 3/RR_Submission_20261117/RR_Submission_Package_ Revised_20261118/`.
+This document has been synchronised with the current submission-package directory structure. The legacy directory `04_Reproducibility` is now `04_Reproducibility`, and document references have been updated from `RR_MANUSCRIPT_v2.docx` to `RR_MANUSCRIPT_v2.docx`, `RR.txt` to `RR.txt`, `ZENODO_UPLOAD_READY.md` to `ZENODO_UPLOAD_READY.md`, and `RR_ALL_TABLES_ThreeLine.docx` to `RR_ALL_TABLES_ThreeLine.docx`. References to legacy subdirectories (`rr_figures/`, `_r43_final_build_chain/`, `A7_dense/`, `A23_ldaware/`, `repair_logs/`, `03_tables/`, `04_supplementary/`, `05_methods_repro/`, `00_Manuscript/`, `05_Literature_And_Audit/`, `06_Submission_Fields/`) that are not present in the current submission package are retained for provenance; the actually deposited analysis files are the 79 files under `04_Reproducibility/` and the 13 files under `08_Analysis_Results/`. The current package root is `<local-input-path>ssion_20261117/RR_Submission_Package_ Revised_20261118/`.

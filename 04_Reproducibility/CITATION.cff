@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this reproduction package, please cite it as below and cite the associated manuscript."
 type: software
-title: "Reproduction code and audit artefacts for: Circulating CXCL9/10/11 and rheumatoid arthritis genetic liability: a power-bounded mediation analysis of general-population interstitial lung disease"
+title: "Reproduction code and audit artefacts for: Rheumatoid arthritis genetic liability and circulating CXCL9/10/11 in interstitial lung disease and pulmonary fibrosis: a two-step Mendelian randomisation, bidirectional chemokine and detectability study"
 abstract: >-
   Python and R analysis scripts, deposited intermediate result tables, input SHA-256
   fingerprints, run logs and Zenodo packaging metadata for the Respiratory Research
@@ -20,6 +20,10 @@ authors:
     given-names: Yue
     orcid: "https://orcid.org/0009-0002-6375-5796"
     affiliation: "Department of Tumor Research, Xiamen University, Xiamen, China"
+  - family-names: Yu
+    given-names: Xinyan
+    orcid: "https://orcid.org/0009-0002-6530-6054"
+    affiliation: "Department of Rheumatology and Immunology, The Second Affiliated Hospital of Jiaxing University, Jiaxing, China"
   - family-names: Yan
     given-names: Tingting
     orcid: "https://orcid.org/0000-0001-8819-5372"

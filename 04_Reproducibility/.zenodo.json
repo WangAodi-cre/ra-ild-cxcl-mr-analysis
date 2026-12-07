@@ -3,7 +3,7 @@
   "access_right": "open",
   "license": "CC-BY-4.0",
   "language": "eng",
-  "title": "Reproduction code and audit artefacts for: Circulating CXCL9/10/11 and RA–ILD: a power-bounded genetic mediation analysis at this resolution",
+  "title": "Reproduction code and audit artefacts for: Rheumatoid arthritis genetic liability and circulating CXCL9/10/11 in interstitial lung disease and pulmonary fibrosis: a two-step Mendelian randomisation, bidirectional chemokine and detectability study",
   "creators": [
     {
       "name": "Wang, Aodi",
@@ -16,12 +16,17 @@
       "affiliation": "Department of Tumor Research, Xiamen University, Xiamen, China"
     },
     {
+      "name": "Yu, Xinyan",
+      "orcid": "0009-0002-6530-6054",
+      "affiliation": "Department of Rheumatology and Immunology, The Second Affiliated Hospital of Jiaxing University, Jiaxing, China"
+    },
+    {
       "name": "Yan, Tingting",
       "orcid": "0000-0001-8819-5372",
       "affiliation": "Department of Rheumatology and Immunology, The Second Affiliated Hospital of Jiaxing University, Jiaxing, China"
     }
   ],
-  "description": "<p>Reproduction package for the Respiratory Research Original Research manuscript named in the title. This is a software deposit: it contains the Python and R analysis scripts, the deposited intermediate result tables, figure previews, run logs, the input SHA-256 fingerprint tables and the Zenodo packaging metadata. It accompanies the A1-A16 minimal reproduction chain described in RUN_MINIMAL.md, the full audit chain in REPRODUCIBILITY.md and the locked software versions in ENVIRONMENT.md / ENVIRONMENT_LOCK.md / requirements.txt / environment.yml.</p><p>Data availability: no third-party input data are redistributed in this deposit. FinnGen R13 GWAS, GWAS Catalog GCST90018863 and GCST90018908, GTEx v11 eGenes, UKB-PPP cis-pQTL files, the SCALLOP 87-protein working set, the GEO GSE244596 expression matrix and the 1000 Genomes EUR LD reference are external read-only inputs. Their absolute local paths, byte sizes and SHA-256 digests are listed verbatim in README_ZENODO.md and in INPUT_FINGERPRINTS.tsv; FinnGen R13 and UKB-PPP require an approved application. The working-data base under G:\\Gutai 3\\coloc_work is retained outside the package (RR.txt).</p><p>Licence scope: CC-BY-4.0 applies to the deposited code, documentation, logs and generated artefacts authored by the depositors. Do not apply an open licence to third-party or participant data unless the authors hold the right to do so; those data are not covered by this licence.</p><p>Identifier status: the Olink NPX matrices are cited by the real Zenodo record DOI 10.5281/zenodo.7872791 and concept DOI 10.5281/zenodo.6499387 (CC BY 4.0, published 2022-04-27). This analysis bundle is archived under CC BY 4.0 in the submission package; no analysis-bundle DOI is invented. Zenodo assigns the analysis-bundle record DOI and concept DOI upon publication. The reproducible archive is identified by SUBMISSION_MANIFEST_FINAL.json and SHA256SUMS_FINAL.txt (416 archived files).</p>",
+  "description": "<p>Reproduction package for the Respiratory Research Original Research manuscript named in the title. This is a software deposit: it contains the Python and R analysis scripts, the deposited intermediate result tables, figure previews, run logs, the input SHA-256 fingerprint tables and the Zenodo packaging metadata. It accompanies the A1-A16 minimal reproduction chain described in RUN_MINIMAL.md, the full audit chain in REPRODUCIBILITY.md and the locked software versions in ENVIRONMENT.md / ENVIRONMENT_LOCK.md / requirements.txt / environment.yml.</p><p>Data availability: no third-party input data are redistributed in this deposit. FinnGen R13 GWAS, GWAS Catalog GCST90018863 and GCST90018908, GTEx v11 lung eQTL summary data, UKB-PPP cis-pQTL files, the SCALLOP 87-protein working set, the GEO GSE244596 expression matrix and the 1000 Genomes EUR LD reference are external read-only inputs. Their absolute local paths, byte sizes and SHA-256 digests are listed verbatim in README_ZENODO.md and in INPUT_FINGERPRINTS.tsv; FinnGen R13 and UKB-PPP require an approved application. The working-data base under G:\\Gutai 3\\coloc_work is retained outside the package (RR.txt).</p><p>Licence scope: CC-BY-4.0 applies to the deposited code, documentation, logs and generated artefacts authored by the depositors. Do not apply an open licence to third-party or participant data unless the authors hold the right to do so; those data are not covered by this licence.</p><p>Identifier status: the Olink NPX matrices are cited by the real Zenodo record DOI 10.5281/zenodo.7872791 and concept DOI 10.5281/zenodo.6499387 (CC BY 4.0, published 2022-04-27). This analysis bundle is archived under CC BY 4.0 in the submission package; no analysis-bundle DOI is invented. The code is archived on GitHub at https://github.com/WangAodi-cre/ra-ild-cxcl-mr-analysis (release v1.2.4) and Zenodo assigns the record DOI upon publication. The reproducible archive is identified by SUBMISSION_MANIFEST_FINAL.json and SHA256SUMS_FINAL.txt (416 archived files).</p>",
   "keywords": [
     "rheumatoid arthritis",
     "interstitial lung disease",
@@ -114,12 +119,12 @@
   "references": [
     "FinnGen R13: https://r13.finngen.fi/ (application required).",
     "GWAS Catalog GCST90018863 (UK Biobank ILD) and GCST90018908 (UK Biobank pulmonary fibrosis).",
-    "GTEx v11 eGenes: https://gtexportal.org/ ; per-file SHA-256 in GTEX_V11_EGENES_FILE_MANIFEST.tsv.",
+    "GTEx v11 lung eQTL summary data: https://gtexportal.org/ ; per-file SHA-256 in the deposited input-fingerprint table.",
     "UKB-PPP: https://www.synapse.org/ (Synapse accession ID supplied from the approved data application at submission; not invented in this deposit).",
     "SCALLOP panel: Zhao JH et al., Nat Immunol 2023, doi:10.1038/s41590-023-01588-w; GWAS Catalog accessions GCST90274758..GCST90274844; per-file SHA-256 in SCALLOP_PANEL_FILE_MANIFEST.tsv.",
     "GEO GSE244596: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244596 .",
     "1000 Genomes Phase 3 EUR reference, SMR-formatted GRCh38.",
-    "Administrative placeholders carried over from RR_MANUSCRIPT_v2.docx L31: [UKB_APPLICATION_NUMBER]; [SYNAPSE_ACCESSION]; [IRB_INSTITUTION]; [IRB_DETERMINATION_ID]; [IRB_DETERMINATION_DATE]; [OPEN_ACCESS_FEE_FUNDING]; [INVOICE_ADDRESSEE]; [CODE_REPOSITORY_PERSISTENT_ID]; [SUGGESTED_REVIEWERS]."
+    "Administrative fields are supplied through the journal submission system and are intentionally absent from this public metadata."
   ],
-  "notes": "Package prepared 2026-11-14 from the local deposition RR_Submission_20261117/RR_Submission_Package_ Revised_20261118/04_Reproducibility. Deposit-level DOI and publication date are assigned by Zenodo at publication and are intentionally not prefilled. See ZENODO_UPLOAD_READY.md for the pre-upload self-check, and SHA256SUMS / MANIFEST_ZENODO.json for file-level integrity. [Updated 2026-11-19: manifest-based archive identity; analysis-bundle DOI fields are assigned by Zenodo upon publication and are not prefilled.]"
+  "notes": "Package prepared 2026-11-14 from the local deposition the final submission package/04_Reproducibility. Deposit-level DOI and publication date are assigned by Zenodo at publication and are intentionally not prefilled. See ZENODO_UPLOAD_READY.md for the pre-upload self-check, and SHA256SUMS / MANIFEST_ZENODO.json for file-level integrity. [Updated 2026-11-19: manifest-based archive identity; release v1.2.4 is dated 6 December 2026; web resources were accessed on 6 December 2026; analysis-bundle DOI fields are assigned by Zenodo upon publication and are not prefilled.]"
 }
